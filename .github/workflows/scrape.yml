@@ -1,0 +1,42 @@
+name: Mackolik Otomatik Veri Kaydı
+
+permissions:
+  contents: write
+
+on:
+  schedule:
+    # Türkiye saati 23:59 (UTC 20:59) - Ertesi günün açılış oranları
+    - cron: '59 20 * * *'
+    # Türkiye saati 08:30 (UTC 05:30) - Dünün kapanış oranları ve skorları
+    - cron: '30 5 * * *'
+  workflow_dispatch: # Manuel test için
+
+jobs:
+  scrape-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Python Kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          
+      - name: Bağımlılıkları Yükle
+        run: pip install -r requirements.txt
+        
+      - name: Veriyi Çek ve Kaydet
+        run: |
+          TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
+          YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
+          
+          python scraper.py $TOMORROW opening
+          python scraper.py $YESTERDAY closing
+          
+      - name: Değişiklikleri Commit Et ve Pushla
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Otomatik veri güncellemesi: $(date -u +%Y-%m-%d)"
+          git push
