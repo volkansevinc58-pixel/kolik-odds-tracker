@@ -2,44 +2,56 @@ import sys
 import json
 import os
 import requests
-from datetime import datetime, timedelta
 
 def fetch_mackolik_data(date_str, mode):
     print(f"Maçkolik'ten veri çekiliyor: Tarih={date_str}, Mod={mode}")
     
-    # Maçkolik'in arka plan veri sunucusu (Günlük maç listesi)
-    # Bu adres, o günün tüm maçlarını ve oranlarını JSON olarak döndürür.
-    url = f"https://vd.mackolik.com/livedata?date={date_str}"
+    # Maçkolik'in güncel ve daha güvenilir veri sunucusu (API)
+    # Tarih formatını Maçkolik'in istediği formata (YYYY-MM-DD) çeviriyoruz.
+    url = f"https://sportsapi.mackolik.com/api/sports/football/match-list?date={date_str}"
     
+    # Tarayıcı taklidi yapıyoruz ki GitHub engellenmesin
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Origin": "https://www.mackolik.com",
         "Referer": "https://www.mackolik.com/"
     }
 
     try:
-        response = requests.get(url, headers=headers, timeout=15)
-        response.raise_for_status() # Hata varsa yakala
+        response = requests.get(url, headers=headers, timeout=20)
+        
+        # Eğer sunucu 200 (Başarılı) dışında bir kod dönerse hatayı fırlat
+        response.raise_for_status() 
         
         raw_data = response.json()
         
-        # Maçkolik'ten gelen devasa veriyi sadeleştiriyoruz
         matches = []
-        # Gelen verinin yapısına göre (genelde 'data' veya 'matches' anahtarı altındadır)
-        # burada gerekli filtrelemeyi yapacağız. Şimdilik ham veriyi alalım.
-        
-        if "data" in raw_data:
-            for match in raw_data["data"]:
-                # Sadece gerekli alanları çekelim
+        # Gelen verinin yapısını kontrol ediyoruz
+        if isinstance(raw_data, list):
+            match_list = raw_data
+        elif isinstance(raw_data, dict) and "data" in raw_data:
+            match_list = raw_data["data"]
+        else:
+            match_list = []
+
+        for match in match_list:
+            # Maçkolik veri yapısına göre filtreleme (Gerekirse güncellenecek)
+            try:
                 match_info = {
-                    "mac_id": match.get("id"),
-                    "lig": match.get("leagueName"),
-                    "ev_sahibi": match.get("homeTeamName"),
-                    "misafir": match.get("awayTeamName"),
-                    "mac_sonucu_oranlari": match.get("odds", {}).get("1x2", {}),
+                    "mac_id": match.get("id") or match.get("matchId"),
+                    "lig": match.get("leagueName") or match.get("league", {}).get("name"),
+                    "ev_sahibi": match.get("homeTeamName") or match.get("homeTeam", {}).get("name"),
+                    "misafir": match.get("awayTeamName") or match.get("awayTeam", {}).get("name"),
+                    "mac_sonucu_oranlari": match.get("odds", {}),
                     "skor": f"{match.get('homeScore', '')} - {match.get('awayScore', '')}" if mode == 'closing' else ""
                 }
-                matches.append(match_info)
+                # Boş maçları listeye ekleme
+                if match_info["ev_sahibi"]: 
+                    matches.append(match_info)
+            except Exception as inner_e:
+                continue
                 
         final_data = {
             "date": date_str,
