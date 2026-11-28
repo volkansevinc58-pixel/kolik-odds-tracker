@@ -35,7 +35,6 @@ def fetch_mackolik_data(date_str, mode):
                     ev_sahibi = row[2] if len(row) > 2 else None
                     misafir = row[4] if len(row) > 4 else None
                     
-                    # Ertelenmiş veya hatalı maçları atla
                     if not ev_sahibi or not misafir or misafir == "Ert.":
                         continue
                     
@@ -43,7 +42,6 @@ def fetch_mackolik_data(date_str, mode):
                     lig_kodu = None
                     ulke = None
                     
-                    # Lig bilgisini dinamik olarak bul
                     for item in row:
                         if isinstance(item, list):
                             if len(item) > 3 and isinstance(item[3], str) and ("Lig" in item[3] or "Kupa" in item[3] or "Süper" in item[3]):
@@ -54,10 +52,6 @@ def fetch_mackolik_data(date_str, mode):
                     
                     if not lig_adi:
                         continue
-                        
-                    # FİLTRE KALDIRILDI: Artık tüm ülkeleri çekiyoruz.
-                    # if ulke != "Türkiye":
-                    #     continue
 
                     match_info = {
                         "mac_id": row[0],
@@ -72,7 +66,6 @@ def fetch_mackolik_data(date_str, mode):
                         "oran_2": row[20] if len(row) > 20 else None,
                     }
                     
-                    # Skor bilgisi (Kapanış modu için)
                     if mode == 'closing' and len(row) > 7:
                         match_info["skor"] = f"{row[6]} - {row[7]}"
                     else:
@@ -91,7 +84,6 @@ def fetch_mackolik_data(date_str, mode):
         }
 
     except Exception as e:
-        print(f"Hata oluştu: {e}")
         final_data = {
             "date": date_str,
             "mode": mode,
