@@ -30,35 +30,33 @@ def fetch_mackolik_data(date_str, mode):
         raw_data = response.json()
         matches = []
         
-        # "m" dizisi maçları içerir
         if isinstance(raw_data, dict) and "m" in raw_data:
             for row in raw_data["m"]:
                 try:
-                    # İndekslere göre veriyi ayıklıyoruz
+                    # Sütun sıralarını (indeksleri) ham veriye göre düzelttik
                     ev_sahibi = row[2] if len(row) > 2 else None
                     misafir = row[4] if len(row) > 4 else None
                     
-                    # Ertelenmiş maçları atla
-                    if misafir == "Ert." or ev_sahibi is None or misafir is None:
+                    # Ertelenmiş veya hatalı maçları atla
+                    if not ev_sahibi or not misafir or misafir == "Ert.":
                         continue
                     
-                    # Durum kodunu kontrol et (0: Oynanmamış)
-                    durum = row[5] if len(row) > 5 else 0
-                    if durum == 9: # Ertelenmiş
-                        continue
-
+                    # Veriyi çek
                     match_info = {
-                        "mac_id": row[0] if len(row) > 0 else None,
-                        "lig": row[26][1] if len(row) > 26 and isinstance(row[26], list) else None,
-                        "lig_adi": row[26][3] if len(row) > 26 and isinstance(row[26], list) else None,
-                        "saat": row[17] if len(row) > 17 else None,
+                        "mac_id": row[0],
+                        "saat": row[16] if len(row) > 16 else None,
                         "ev_sahibi": ev_sahibi,
                         "misafir": misafir,
-                        "oran_1": row[19] if len(row) > 19 else None,
-                        "oran_X": row[20] if len(row) > 20 else None,
-                        "oran_2": row[21] if len(row) > 21 else None,
+                        "oran_1": row[18] if len(row) > 18 else None,
+                        "oran_X": row[19] if len(row) > 19 else None,
+                        "oran_2": row[20] if len(row) > 20 else None,
+                        # row[25] içinde lig bilgisi olan bir dizi var
+                        "lig_ulke": row[25][1] if len(row) > 25 and isinstance(row[25], list) else None,
+                        "lig_adi": row[25][3] if len(row) > 25 and isinstance(row[25], list) else None,
+                        "lig_kodu": row[25][9] if len(row) > 25 and isinstance(row[25], list) else None,
                     }
                     
+                    # Skor bilgisi (Kapanış modu için)
                     if mode == 'closing' and len(row) > 7:
                         match_info["skor"] = f"{row[6]} - {row[7]}"
                     else:
