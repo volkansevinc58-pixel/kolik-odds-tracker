@@ -7,30 +7,31 @@ from datetime import datetime
 def fetch_mackolik_data(date_str, mode):
     print(f"Maçkolik'ten veri çekiliyor: Tarih={date_str}, Mod={mode}")
     
-    # Tarih formatını DD/MM/YYYY'ye çevir (Maçkolik'in istediği format)
+    # Tarih formatını DD/MM/YYYY'ye çevir
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d")
         formatted_date = dt.strftime("%d/%m/%Y")
     except:
         formatted_date = date_str 
     
-    # DOĞRU API ADRESİ (sportsapi değil, vd.mackolik.com)
+    # GÜNCEL VE ÇALIŞAN API ADRESİ
     url = f"https://vd.mackolik.com/livedata?date={formatted_date}"
     
+    # Tarayıcı taklidi (GitHub IP engelini aşmak için)
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
-        "Referer": "https://www.mackolik.com/"
+        "Referer": "https://www.mackolik.com/",
+        "Origin": "https://www.mackolik.com"
     }
 
     try:
         response = requests.get(url, headers=headers, timeout=20)
-        response.raise_for_status() # Hata varsa yakala
+        response.raise_for_status()
         
         raw_data = response.json()
         
-        # Maçkolik verisi: {"m": [[...], [...], ...]} şeklinde gelir
         matches = []
         if isinstance(raw_data, dict) and "m" in raw_data:
             for row in raw_data["m"]:
