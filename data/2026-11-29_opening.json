@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "mode": "opening",
   "status": "success",
-  "match_count": 453,
+  "match_count": 454,
   "matches": [
     {
       "mac_id": 4542766,
@@ -246,9 +246,9 @@
       "lig_ulke": "Fransa",
       "lig_adi": "Ligue 1",
       "lig_kodu": "FR1",
-      "oran_1": "2.06",
+      "oran_1": "2.02",
       "oran_X": "3.18",
-      "oran_2": "2.57",
+      "oran_2": "2.65",
       "skor": ""
     },
     {
@@ -1133,6 +1133,19 @@
       "oran_1": "2.29",
       "oran_X": "2.94",
       "oran_2": "2.19",
+      "skor": ""
+    },
+    {
+      "mac_id": 4582242,
+      "saat": "17:00",
+      "ev_sahibi": "Biesheim",
+      "misafir": "Racing Besançon",
+      "lig_ulke": "Fransa",
+      "lig_adi": "Kupa 8.Tur",
+      "lig_kodu": "FRK",
+      "oran_1": "2.13",
+      "oran_X": "2.60",
+      "oran_2": "2.63",
       "skor": ""
     },
     {
@@ -2807,9 +2820,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "1.52",
-      "oran_X": "3.16",
-      "oran_2": "3.86",
+      "oran_1": "1.54",
+      "oran_X": "3.20",
+      "oran_2": "3.68",
       "skor": ""
     },
     {
@@ -2820,9 +2833,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "1.30",
-      "oran_X": "3.37",
-      "oran_2": "6.02",
+      "oran_1": "1.28",
+      "oran_X": "3.47",
+      "oran_2": "5.93",
       "skor": ""
     },
     {
@@ -2833,9 +2846,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "1.79",
-      "oran_X": "2.80",
-      "oran_2": "3.15",
+      "oran_1": "1.80",
+      "oran_X": "2.86",
+      "oran_2": "3.02",
       "skor": ""
     },
     {
@@ -2859,9 +2872,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "1.75",
-      "oran_X": "2.76",
-      "oran_2": "3.34",
+      "oran_1": "1.76",
+      "oran_X": "2.82",
+      "oran_2": "3.22",
       "skor": ""
     },
     {
@@ -2872,9 +2885,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "4.03",
-      "oran_X": "2.98",
-      "oran_2": "1.54",
+      "oran_1": "3.50",
+      "oran_X": "2.97",
+      "oran_2": "1.64",
       "skor": ""
     },
     {
@@ -2924,9 +2937,9 @@
       "lig_ulke": "İspanya",
       "lig_adi": "Primera Lig RFEF Grup 2",
       "lig_kodu": "İS3",
-      "oran_1": "1.56",
-      "oran_X": "2.99",
-      "oran_2": "3.89",
+      "oran_1": "1.62",
+      "oran_X": "2.96",
+      "oran_2": "3.59",
       "skor": ""
     },
     {
@@ -2937,9 +2950,9 @@
       "lig_ulke": "İspanya",
       "lig_adi": "Primera Lig RFEF Grup 2",
       "lig_kodu": "İS3",
-      "oran_1": "1.63",
+      "oran_1": "1.72",
       "oran_X": "2.93",
-      "oran_2": "3.56",
+      "oran_2": "3.22",
       "skor": ""
     },
     {
@@ -3340,9 +3353,9 @@
       "lig_ulke": "Bolivya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "BOLİ",
-      "oran_1": "1.91",
-      "oran_X": "3.22",
-      "oran_2": "2.51",
+      "oran_1": "1.84",
+      "oran_X": "3.31",
+      "oran_2": "2.59",
       "skor": ""
     },
     {
@@ -3432,8 +3445,8 @@
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "HON",
       "oran_1": "1.21",
-      "oran_X": "4.01",
-      "oran_2": "6.15",
+      "oran_X": "4.11",
+      "oran_2": "6.30",
       "skor": ""
     },
     {
@@ -3444,9 +3457,9 @@
       "lig_ulke": "Honduras",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "HON",
-      "oran_1": "2.36",
-      "oran_X": "2.86",
-      "oran_2": "2.18",
+      "oran_1": "2.43",
+      "oran_X": "2.89",
+      "oran_2": "2.10",
       "skor": ""
     },
     {
