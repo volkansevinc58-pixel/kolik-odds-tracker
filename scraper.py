@@ -32,7 +32,6 @@ def fetch_mackolik_data(date_str, mode):
         if isinstance(raw_data, dict) and "m" in raw_data:
             for row in raw_data["m"]:
                 try:
-                    # Takım isimleri
                     ev_sahibi = row[2] if len(row) > 2 else None
                     misafir = row[4] if len(row) > 4 else None
                     
@@ -40,25 +39,23 @@ def fetch_mackolik_data(date_str, mode):
                     if not ev_sahibi or not misafir or misafir == "Ert.":
                         continue
                     
-                    # Lig bilgisini bulmak için satır içindeki tüm listeleri (dizileri) tara
                     lig_adi = None
                     lig_kodu = None
                     ulke = None
                     
+                    # Lig bilgisini dinamik olarak bul
                     for item in row:
                         if isinstance(item, list):
-                            # İçinde "Lig" kelimesi geçen bir metin var mı? (örneğin "Süper Lig", "1. Lig")
                             if len(item) > 3 and isinstance(item[3], str) and ("Lig" in item[3] or "Kupa" in item[3] or "Süper" in item[3]):
-                                ulke = item[1] # "Türkiye"
-                                lig_adi = item[3] # "Süper Lig"
-                                lig_kodu = item[9] if len(item) > 9 else None # "TSL"
+                                ulke = item[1] 
+                                lig_adi = item[3] 
+                                lig_kodu = item[9] if len(item) > 9 else None 
                                 break
                     
-                    # Eğer lig bulunamadıysa atla (istenmeyen maçları filtrelemek için)
                     if not lig_adi:
                         continue
                         
-                    # Sadece Türkiye liglerini almak isterseniz burayı açabilirsiniz:
+                    # FİLTRE KALDIRILDI: Artık tüm ülkeleri çekiyoruz.
                     # if ulke != "Türkiye":
                     #     continue
 
