@@ -7,7 +7,7 @@ on:
   schedule:
     # Türkiye saati 23:59 (UTC 20:59) - Ertesi günün açılış oranları
     - cron: '59 20 * * *'
-    # Türkiye saati 08:30 (UTC 05:30) - Dünün kapanış oranları ve skorları
+    # Türkiye saati 08:30 (UTC 05:30) - Önceki günün kapanış oranları ve skorları
     - cron: '30 5 * * *'
   workflow_dispatch: # Manuel test için
 
@@ -24,11 +24,24 @@ jobs:
           
       - name: Bağımlılıkları Yükle
         run: pip install -r requirements.txt
+
+      - name: Türkiye Saatini Ayarla
+        run: echo "TZ=Europe/Istanbul" >> $GITHUB_ENV
         
       - name: Veriyi Çek ve Kaydet
         run: |
+          # Sistem saati Türkiye'ye ayarlandığı için dün ve yarın sorunsuz hesaplanır
           TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
           YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
+          TODAY=$(date +%Y-%m-%d)
+          
+          echo "İşlem tarihi (TR): $TODAY"
+          echo "Çekilecek Açılış: $TOMORROW"
+          echo "Çekilecek Kapanış: $YESTERDAY"
+          
+          # Saat 23:59 ise yarının açılışını çek
+          # Saat 08:30 ise dünün kapanışını çek
+          # (Basit bir mantıkla ikisini de çalıştırıp dosyaları ayırabiliriz)
           
           python scraper.py $TOMORROW opening
           python scraper.py $YESTERDAY closing
