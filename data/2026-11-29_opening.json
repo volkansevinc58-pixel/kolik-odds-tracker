@@ -207,9 +207,9 @@
       "lig_ulke": "İspanya",
       "lig_adi": "LaLiga",
       "lig_kodu": "İS1",
-      "oran_1": "2.44",
-      "oran_X": "3.09",
-      "oran_2": "2.21",
+      "oran_1": "2.40",
+      "oran_X": "3.08",
+      "oran_2": "2.24",
       "skor": ""
     },
     {
@@ -311,9 +311,9 @@
       "lig_ulke": "Belçika",
       "lig_adi": "Pro Lig",
       "lig_kodu": "BEL",
-      "oran_1": "3.07",
+      "oran_1": "3.16",
       "oran_X": "3.37",
-      "oran_2": "1.77",
+      "oran_2": "1.74",
       "skor": ""
     },
     {
@@ -480,9 +480,9 @@
       "lig_ulke": "Yunanistan",
       "lig_adi": "Süper Lig",
       "lig_kodu": "YUN",
-      "oran_1": "3.67",
-      "oran_X": "3.03",
-      "oran_2": "1.59",
+      "oran_1": "3.75",
+      "oran_X": "3.05",
+      "oran_2": "1.56",
       "skor": ""
     },
     {
@@ -598,8 +598,8 @@
       "lig_adi": "Czech Liga",
       "lig_kodu": "ÇEK",
       "oran_1": "1.08",
-      "oran_X": "5.27",
-      "oran_2": "8.04",
+      "oran_X": "5.37",
+      "oran_2": "8.35",
       "skor": ""
     },
     {
@@ -1170,7 +1170,7 @@
       "lig_adi": "Kupa 8.Tur",
       "lig_kodu": "FRK",
       "oran_1": "1.00",
-      "oran_X": "11.65",
+      "oran_X": "11.40",
       "oran_2": "17.35",
       "skor": ""
     },
@@ -2807,9 +2807,9 @@
       "lig_ulke": "Guatemala",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "GUAT",
-      "oran_1": "1.42",
-      "oran_X": "3.31",
-      "oran_2": "4.35",
+      "oran_1": "1.52",
+      "oran_X": "3.16",
+      "oran_2": "3.86",
       "skor": ""
     },
     {
@@ -3249,9 +3249,9 @@
       "lig_ulke": "Hong Kong",
       "lig_adi": "HKFA 1.Lig",
       "lig_kodu": "HK2",
-      "oran_1": "1.46",
-      "oran_X": "3.63",
-      "oran_2": "3.67",
+      "oran_1": "1.48",
+      "oran_X": "3.57",
+      "oran_2": "3.57",
       "skor": ""
     },
     {
@@ -3262,9 +3262,9 @@
       "lig_ulke": "Hong Kong",
       "lig_adi": "HKFA 1.Lig",
       "lig_kodu": "HK2",
-      "oran_1": "1.29",
-      "oran_X": "4.11",
-      "oran_2": "4.65",
+      "oran_1": "1.34",
+      "oran_X": "3.94",
+      "oran_2": "4.28",
       "skor": ""
     },
     {
@@ -3379,9 +3379,9 @@
       "lig_ulke": "Honduras",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "HON",
-      "oran_1": "3.19",
-      "oran_X": "3.21",
-      "oran_2": "1.64",
+      "oran_1": "3.35",
+      "oran_X": "3.31",
+      "oran_2": "1.58",
       "skor": ""
     },
     {
@@ -3392,9 +3392,9 @@
       "lig_ulke": "Honduras",
       "lig_adi": "Ulusal Lig Apertura",
       "lig_kodu": "HON",
-      "oran_1": "1.19",
-      "oran_X": "4.35",
-      "oran_2": "6.16",
+      "oran_1": "1.21",
+      "oran_X": "4.26",
+      "oran_2": "5.93",
       "skor": ""
     },
     {
@@ -4471,9 +4471,9 @@
       "lig_ulke": "Karadağ",
       "lig_adi": "1.Lig",
       "lig_kodu": "KARA",
-      "oran_1": "5.98",
-      "oran_X": "3.57",
-      "oran_2": "1.28",
+      "oran_1": "6.15",
+      "oran_X": "3.64",
+      "oran_2": "1.26",
       "skor": ""
     },
     {
