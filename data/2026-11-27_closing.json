@@ -1,7 +1,2220 @@
 {
   "date": "2026-11-27",
   "mode": "closing",
-  "status": "error",
-  "error_message": "HTTPSConnectionPool(host='sportsapi.mackolik.com', port=443): Max retries exceeded with url: /api/sports/football/match-list?date=2026-11-27 (Caused by NameResolutionError(\"HTTPSConnection(host='sportsapi.mackolik.com', port=443): Failed to resolve 'sportsapi.mackolik.com' ([Errno -2] Name or service not known)\"))",
-  "matches": []
+  "status": "success",
+  "match_count": 316,
+  "matches": [
+    {
+      "mac_id": 4542764,
+      "lig": 3331019,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4542763,
+      "lig": 3331096,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4579503,
+      "lig": 3336086,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4579502,
+      "lig": 3336281,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481129,
+      "lig": 3331459,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4492394,
+      "lig": 3336789,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4475171,
+      "lig": 3331070,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4476605,
+      "lig": 3331253,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4495528,
+      "lig": 3331036,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481602,
+      "lig": 3330843,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4517058,
+      "lig": 3337046,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4522627,
+      "lig": 3389705,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4522629,
+      "lig": 3389699,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4522626,
+      "lig": 3389701,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4480783,
+      "lig": 3331405,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4492846,
+      "lig": 3336683,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488892,
+      "lig": 3331002,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580855,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580856,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580849,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580850,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580844,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580843,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580837,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580838,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4495846,
+      "lig": 3330805,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4495848,
+      "lig": 3331243,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481955,
+      "lig": 3330900,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481950,
+      "lig": 3330928,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481949,
+      "lig": 3331010,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481951,
+      "lig": 3331089,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481952,
+      "lig": 3331266,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481953,
+      "lig": 3331293,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4481954,
+      "lig": 3331370,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4496539,
+      "lig": 3331140,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4474530,
+      "lig": 3331242,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4484425,
+      "lig": 3332618,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4484429,
+      "lig": 3332625,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4503911,
+      "lig": 3333217,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508220,
+      "lig": 3331950,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4501666,
+      "lig": 3333074,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4501671,
+      "lig": 3332571,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4478108,
+      "lig": 3332256,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4546763,
+      "lig": 3331049,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4501229,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582231,
+      "lig": 3400389,
+      "ev_sahibi": 8,
+      "misafir": "Pen",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582232,
+      "lig": 3400378,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582233,
+      "lig": 3400382,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4579867,
+      "lig": 3359434,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4423391,
+      "lig": 3336598,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582338,
+      "lig": 3421466,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582339,
+      "lig": 3421465,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4523922,
+      "lig": 3330976,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4523921,
+      "lig": 3330813,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4579619,
+      "lig": 3351728,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583223,
+      "lig": 3422220,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583153,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583154,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583224,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583155,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580090,
+      "lig": 3351647,
+      "ev_sahibi": 8,
+      "misafir": "Pen",
+      "skor": 0
+    },
+    {
+      "mac_id": 4517364,
+      "lig": 3336506,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4476066,
+      "lig": 3330875,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4517733,
+      "lig": 3331225,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4535972,
+      "lig": 3330878,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4535970,
+      "lig": 3331451,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4476314,
+      "lig": 3330792,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4476311,
+      "lig": 3330825,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4474333,
+      "lig": 3333361,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508491,
+      "lig": 3330895,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508492,
+      "lig": 3330952,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508494,
+      "lig": 3330971,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508493,
+      "lig": 3331001,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508489,
+      "lig": 3331104,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508490,
+      "lig": 3331110,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580243,
+      "lig": 3386749,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580242,
+      "lig": 3386755,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580244,
+      "lig": 3386753,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580245,
+      "lig": 3386750,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486942,
+      "lig": 3331085,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486940,
+      "lig": 3331296,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4540520,
+      "lig": 3330852,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4491030,
+      "lig": 3331086,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4491033,
+      "lig": 3331346,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4485111,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582811,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582813,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582812,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582814,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582795,
+      "lig": 3422250,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582840,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582841,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571423,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571424,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571394,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571377,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571378,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4498144,
+      "lig": 3331050,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4484685,
+      "lig": 3331074,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486266,
+      "lig": 3332252,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486261,
+      "lig": 3333397,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536761,
+      "lig": 3347250,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536764,
+      "lig": 3347419,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571293,
+      "lig": 3330767,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571294,
+      "lig": 3330803,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4435485,
+      "lig": 3411721,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4482252,
+      "lig": 3331039,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4482256,
+      "lig": 3330877,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4482253,
+      "lig": 3330949,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574646,
+      "lig": 3330964,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574645,
+      "lig": 3331377,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4504146,
+      "lig": 3330876,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4504145,
+      "lig": 3331026,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4539823,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4539822,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4496732,
+      "lig": 3331340,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582869,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582870,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582846,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582847,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4483808,
+      "lig": 3332337,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486589,
+      "lig": 3332532,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4486591,
+      "lig": 3331612,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536908,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536909,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536914,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580384,
+      "lig": 3424411,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4502621,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538577,
+      "lig": 3331240,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4510608,
+      "lig": 3330948,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581082,
+      "lig": 3347243,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581081,
+      "lig": 3347597,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572353,
+      "lig": 3330955,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571471,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571472,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4539117,
+      "lig": 3331259,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4520095,
+      "lig": 3331530,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4520099,
+      "lig": 3331666,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4520097,
+      "lig": 3332038,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4520093,
+      "lig": 3332169,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4515061,
+      "lig": 3330844,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571241,
+      "lig": 3331216,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4506425,
+      "lig": 3330873,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4506428,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4507044,
+      "lig": 3330766,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4507047,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4507048,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4493271,
+      "lig": 3336957,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4493654,
+      "lig": 3337316,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4551363,
+      "lig": 3330924,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4551362,
+      "lig": 3331188,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574850,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574852,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574851,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574853,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4540684,
+      "lig": 3331386,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544175,
+      "lig": 3331144,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544172,
+      "lig": 3331348,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544173,
+      "lig": 3331413,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544174,
+      "lig": 3331449,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4550897,
+      "lig": 3359446,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582335,
+      "lig": 3419807,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538131,
+      "lig": 3330816,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538132,
+      "lig": 3330832,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538134,
+      "lig": 3330853,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538133,
+      "lig": 3331215,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538135,
+      "lig": 3331437,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582793,
+      "lig": 3418588,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582794,
+      "lig": 3418589,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508713,
+      "lig": 3331995,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508711,
+      "lig": 3330980,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508712,
+      "lig": 3331042,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508952,
+      "lig": 3330804,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508953,
+      "lig": 3330950,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508954,
+      "lig": 3331044,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508950,
+      "lig": 3331062,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4508951,
+      "lig": 3330973,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4537655,
+      "lig": 3331362,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582747,
+      "lig": 3389712,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582748,
+      "lig": 3389715,
+      "ev_sahibi": 6,
+      "misafir": "UZ",
+      "skor": 0
+    },
+    {
+      "mac_id": 4547355,
+      "lig": 3331031,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4547354,
+      "lig": 3331466,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4547356,
+      "lig": 3332830,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4552305,
+      "lig": 3336531,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582730,
+      "lig": 3411592,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4519716,
+      "lig": 3331357,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4527332,
+      "lig": 3333243,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544764,
+      "lig": 3330845,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544762,
+      "lig": 3330885,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4544761,
+      "lig": 3330778,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4523690,
+      "lig": 3333202,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4523688,
+      "lig": 3332656,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4511102,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488549,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488548,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488544,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488547,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4488546,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563370,
+      "lig": 3336968,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4564260,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4564262,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4564261,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4564263,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4477289,
+      "lig": 3332762,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4477290,
+      "lig": 3332926,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581573,
+      "lig": 3419904,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4561655,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4540941,
+      "lig": 3347304,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4540948,
+      "lig": 3347528,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4540944,
+      "lig": 3347530,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580990,
+      "lig": 3380313,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4526851,
+      "lig": 3331983,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4526853,
+      "lig": 3333237,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4526855,
+      "lig": 3333438,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4447667,
+      "lig": 3326434,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4447670,
+      "lig": 3326435,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4536695,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574960,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4574964,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4571963,
+      "lig": 3427780,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582767,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548564,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548566,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548565,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548563,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4537319,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572693,
+      "lig": 3330912,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572694,
+      "lig": 3331133,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572695,
+      "lig": 3330940,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581264,
+      "lig": 3331324,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572696,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572697,
+      "lig": 3330977,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572698,
+      "lig": 3331285,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581265,
+      "lig": 3331194,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581850,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581851,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581852,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580125,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580126,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580455,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580454,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4580456,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4561026,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4561027,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548960,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548959,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549091,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549093,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549092,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548431,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548435,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548432,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548436,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548832,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548831,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548828,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548830,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548700,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548696,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4548695,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4512056,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4512671,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4512665,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538229,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538231,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538230,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538276,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538261,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4538260,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4573167,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549239,
+      "lig": 3330771,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549240,
+      "lig": 3331027,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549242,
+      "lig": 3330957,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4549243,
+      "lig": 3330983,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563868,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563867,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563869,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563871,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4564125,
+      "lig": 0,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563872,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4563877,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4556522,
+      "lig": 3331355,
+      "ev_sahibi": 9,
+      "misafir": "Ert.",
+      "skor": 0
+    },
+    {
+      "mac_id": 4556523,
+      "lig": 3331131,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581611,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4581610,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583325,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583326,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4542487,
+      "lig": 3331256,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4554925,
+      "lig": 0,
+      "ev_sahibi": 4,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497642,
+      "lig": 3331112,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497643,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497641,
+      "lig": 3331202,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497659,
+      "lig": 3331015,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497661,
+      "lig": 3331093,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4497660,
+      "lig": 3331257,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545547,
+      "lig": 3333087,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545546,
+      "lig": 3332258,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545548,
+      "lig": 3331517,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545569,
+      "lig": 3331442,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545567,
+      "lig": 3331295,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4545568,
+      "lig": 3331038,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582109,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582110,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582111,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582121,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582122,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582123,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4572445,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582603,
+      "lig": 3337031,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583268,
+      "lig": 3414120,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4583269,
+      "lig": 3414119,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582613,
+      "lig": 3331274,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582614,
+      "lig": 3331429,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582597,
+      "lig": 0,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582642,
+      "lig": 3336131,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    },
+    {
+      "mac_id": 4582637,
+      "lig": 3331186,
+      "ev_sahibi": 13,
+      "misafir": "MS",
+      "skor": 0
+    }
+  ]
 }
