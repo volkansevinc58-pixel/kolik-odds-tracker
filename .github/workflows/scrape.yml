@@ -1,4 +1,5 @@
-name: Mackolik Otomatik Veri Kaydı
+      - name: Analiz Motorunu Çalıştır
+        run: python analyzer.py
 
 permissions:
   contents: write
