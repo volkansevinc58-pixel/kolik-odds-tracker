@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "mode": "opening",
   "status": "success",
-  "match_count": 138,
+  "match_count": 142,
   "matches": [
     {
       "mac_id": 4542765,
@@ -25,9 +25,9 @@
       "lig_ulke": "Türkiye",
       "lig_adi": "Süper Lig",
       "lig_kodu": "TSL",
-      "oran_1": "1.87",
-      "oran_X": "3.44",
-      "oran_2": "2.77",
+      "oran_1": "1.91",
+      "oran_X": "3.42",
+      "oran_2": "2.69",
       "skor": ""
     },
     {
@@ -40,7 +40,7 @@
       "lig_kodu": "İS1",
       "oran_1": "1.80",
       "oran_X": "2.87",
-      "oran_2": "3.51",
+      "oran_2": "3.56",
       "skor": ""
     },
     {
@@ -52,8 +52,8 @@
       "lig_adi": "Premier Lig",
       "lig_kodu": "POR",
       "oran_1": "1.00",
-      "oran_X": "6.78",
-      "oran_2": "12.50",
+      "oran_X": "6.80",
+      "oran_2": "12.55",
       "skor": ""
     },
     {
@@ -116,9 +116,9 @@
       "lig_ulke": "Ukrayna",
       "lig_adi": "Premier Lig",
       "lig_kodu": "UKR",
-      "oran_1": "7.11",
-      "oran_X": "4.29",
-      "oran_2": "1.16",
+      "oran_1": "7.90",
+      "oran_X": "4.56",
+      "oran_2": "1.13",
       "skor": ""
     },
     {
@@ -129,9 +129,9 @@
       "lig_ulke": "Ukrayna",
       "lig_adi": "Premier Lig",
       "lig_kodu": "UKR",
-      "oran_1": "1.16",
-      "oran_X": "4.29",
-      "oran_2": "7.18",
+      "oran_1": "1.20",
+      "oran_X": "4.22",
+      "oran_2": "6.23",
       "skor": ""
     },
     {
@@ -155,9 +155,9 @@
       "lig_ulke": "Sırbistan",
       "lig_adi": "Süper Lig",
       "lig_kodu": "SIRP",
-      "oran_1": "3.57",
-      "oran_X": "3.01",
-      "oran_2": "1.60",
+      "oran_1": "3.05",
+      "oran_X": "2.75",
+      "oran_2": "1.84",
       "skor": ""
     },
     {
@@ -168,9 +168,9 @@
       "lig_ulke": "Arjantin",
       "lig_adi": "Premier Lig 2. Aşama Çeyrek Final",
       "lig_kodu": "ARJ",
-      "oran_1": "1.28",
-      "oran_X": "3.98",
-      "oran_2": "6.59",
+      "oran_1": "1.27",
+      "oran_X": "4.05",
+      "oran_2": "6.70",
       "skor": ""
     },
     {
@@ -181,9 +181,9 @@
       "lig_ulke": "Meksika",
       "lig_adi": "Liga MX Apertura Çeyrek Final",
       "lig_kodu": "MEK",
-      "oran_1": "1.45",
-      "oran_X": "3.72",
-      "oran_2": "4.38",
+      "oran_1": "1.47",
+      "oran_X": "3.59",
+      "oran_2": "4.42",
       "skor": ""
     },
     {
@@ -194,9 +194,9 @@
       "lig_ulke": "Meksika",
       "lig_adi": "Liga MX Apertura Çeyrek Final",
       "lig_kodu": "MEK",
-      "oran_1": "1.49",
-      "oran_X": "3.69",
-      "oran_2": "4.05",
+      "oran_1": "1.52",
+      "oran_X": "3.63",
+      "oran_2": "3.94",
       "skor": ""
     },
     {
@@ -220,9 +220,9 @@
       "lig_ulke": "İran",
       "lig_adi": "Persian Gulf Pro Lig",
       "lig_kodu": "IRAN",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "2.12",
+      "oran_X": "2.59",
+      "oran_2": "2.66",
       "skor": ""
     },
     {
@@ -239,16 +239,16 @@
       "skor": ""
     },
     {
-      "mac_id": 4546173,
+      "mac_id": 4546172,
       "saat": "16:00",
-      "ev_sahibi": "JS El Biar",
-      "misafir": "ASO Chlef",
+      "ev_sahibi": "USM Khenchela",
+      "misafir": "ES Setif",
       "lig_ulke": "Cezayir",
       "lig_adi": "1.Lig",
       "lig_kodu": "CZYR",
-      "oran_1": "1.52",
-      "oran_X": "2.80",
-      "oran_2": "4.59",
+      "oran_1": "2.07",
+      "oran_X": "2.49",
+      "oran_2": "2.86",
       "skor": ""
     },
     {
@@ -259,22 +259,22 @@
       "lig_ulke": "Cezayir",
       "lig_adi": "1.Lig",
       "lig_kodu": "CZYR",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.97",
+      "oran_X": "2.30",
+      "oran_2": "3.44",
       "skor": ""
     },
     {
-      "mac_id": 4546172,
+      "mac_id": 4546173,
       "saat": "16:00",
-      "ev_sahibi": "USM Khenchela",
-      "misafir": "ES Setif",
+      "ev_sahibi": "JS El Biar",
+      "misafir": "ASO Chlef",
       "lig_ulke": "Cezayir",
       "lig_adi": "1.Lig",
       "lig_kodu": "CZYR",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.67",
+      "oran_X": "2.59",
+      "oran_2": "3.99",
       "skor": ""
     },
     {
@@ -389,9 +389,9 @@
       "lig_ulke": "Polonya",
       "lig_adi": "1.Lig",
       "lig_kodu": "POL1",
-      "oran_1": "1.72",
-      "oran_X": "3.19",
-      "oran_2": "2.96",
+      "oran_1": "1.85",
+      "oran_X": "3.11",
+      "oran_2": "2.70",
       "skor": ""
     },
     {
@@ -545,9 +545,9 @@
       "lig_ulke": "Şili",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ŞİL",
-      "oran_1": "1.26",
-      "oran_X": "4.04",
-      "oran_2": "5.25",
+      "oran_1": "1.28",
+      "oran_X": "3.99",
+      "oran_2": "5.06",
       "skor": ""
     },
     {
@@ -558,9 +558,9 @@
       "lig_ulke": "Şili",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ŞİL",
-      "oran_1": "1.64",
-      "oran_X": "3.17",
-      "oran_2": "3.26",
+      "oran_1": "1.67",
+      "oran_X": "3.14",
+      "oran_2": "3.18",
       "skor": ""
     },
     {
@@ -571,9 +571,9 @@
       "lig_ulke": "Şili",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ŞİL",
-      "oran_1": "1.47",
-      "oran_X": "3.40",
-      "oran_2": "3.86",
+      "oran_1": "1.42",
+      "oran_X": "3.49",
+      "oran_2": "4.07",
       "skor": ""
     },
     {
@@ -597,9 +597,9 @@
       "lig_ulke": "Şili",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ŞİL",
-      "oran_1": "1.98",
-      "oran_X": "3.01",
-      "oran_2": "2.52",
+      "oran_1": "2.09",
+      "oran_X": "2.95",
+      "oran_2": "2.40",
       "skor": ""
     },
     {
@@ -675,9 +675,9 @@
       "lig_ulke": "Kuveyt",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KUV",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "8.09",
+      "oran_X": "4.68",
+      "oran_2": "1.12",
       "skor": ""
     },
     {
@@ -688,9 +688,9 @@
       "lig_ulke": "Kuveyt",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KUV",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.46",
+      "oran_X": "3.33",
+      "oran_2": "4.05",
       "skor": ""
     },
     {
@@ -811,6 +811,19 @@
       "skor": ""
     },
     {
+      "mac_id": 4544184,
+      "saat": "22:00",
+      "ev_sahibi": "Newcastle United U21",
+      "misafir": "Brentford U21",
+      "lig_ulke": "İngiltere",
+      "lig_adi": "Premier Lig 2",
+      "lig_kodu": "INGPL2",
+      "oran_1": "1.90",
+      "oran_X": "3.61",
+      "oran_2": "2.32",
+      "skor": ""
+    },
+    {
       "mac_id": 4544178,
       "saat": "22:00",
       "ev_sahibi": "AFC Bournemouth U21",
@@ -818,35 +831,9 @@
       "lig_ulke": "İngiltere",
       "lig_adi": "Premier Lig 2",
       "lig_kodu": "INGPL2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": ""
-    },
-    {
-      "mac_id": 4544179,
-      "saat": "22:00",
-      "ev_sahibi": "Blackburn Rovers U21",
-      "misafir": "Arsenal U21",
-      "lig_ulke": "İngiltere",
-      "lig_adi": "Premier Lig 2",
-      "lig_kodu": "INGPL2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": ""
-    },
-    {
-      "mac_id": 4544181,
-      "saat": "22:00",
-      "ev_sahibi": "Everton U21",
-      "misafir": "Leeds United U21",
-      "lig_ulke": "İngiltere",
-      "lig_adi": "Premier Lig 2",
-      "lig_kodu": "INGPL2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.85",
+      "oran_X": "3.62",
+      "oran_2": "2.41",
       "skor": ""
     },
     {
@@ -857,16 +844,29 @@
       "lig_ulke": "İngiltere",
       "lig_adi": "Premier Lig 2",
       "lig_kodu": "INGPL2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.97",
+      "oran_X": "3.54",
+      "oran_2": "2.26",
       "skor": ""
     },
     {
-      "mac_id": 4544184,
+      "mac_id": 4544181,
       "saat": "22:00",
-      "ev_sahibi": "Newcastle United U21",
-      "misafir": "Brentford U21",
+      "ev_sahibi": "Everton U21",
+      "misafir": "Leeds United U21",
+      "lig_ulke": "İngiltere",
+      "lig_adi": "Premier Lig 2",
+      "lig_kodu": "INGPL2",
+      "oran_1": "1.67",
+      "oran_X": "3.64",
+      "oran_2": "2.78",
+      "skor": ""
+    },
+    {
+      "mac_id": 4544179,
+      "saat": "22:00",
+      "ev_sahibi": "Blackburn Rovers U21",
+      "misafir": "Arsenal U21",
       "lig_ulke": "İngiltere",
       "lig_adi": "Premier Lig 2",
       "lig_kodu": "INGPL2",
@@ -915,23 +915,23 @@
       "skor": ""
     },
     {
-      "mac_id": 4580295,
-      "saat": "16:00",
-      "ev_sahibi": "Foolad Novin Ahvaz",
-      "misafir": "Saipa",
-      "lig_ulke": "İran",
-      "lig_adi": "Azadegan Ligi",
-      "lig_kodu": "IRANAZ",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": ""
-    },
-    {
       "mac_id": 4580296,
       "saat": "16:00",
       "ev_sahibi": "Naft Bandar Abbas",
       "misafir": "Mes Kerman",
+      "lig_ulke": "İran",
+      "lig_adi": "Azadegan Ligi",
+      "lig_kodu": "IRANAZ",
+      "oran_1": "2.39",
+      "oran_X": "2.39",
+      "oran_2": "2.52",
+      "skor": ""
+    },
+    {
+      "mac_id": 4580295,
+      "saat": "16:00",
+      "ev_sahibi": "Foolad Novin Ahvaz",
+      "misafir": "Saipa",
       "lig_ulke": "İran",
       "lig_adi": "Azadegan Ligi",
       "lig_kodu": "IRANAZ",
@@ -948,9 +948,9 @@
       "lig_ulke": "Romanya",
       "lig_adi": "2.Lig",
       "lig_kodu": "ROM2",
-      "oran_1": "2.29",
-      "oran_X": "2.78",
-      "oran_2": "2.28",
+      "oran_1": "2.59",
+      "oran_X": "3.04",
+      "oran_2": "1.93",
       "skor": ""
     },
     {
@@ -961,9 +961,9 @@
       "lig_ulke": "Romanya",
       "lig_adi": "2.Lig",
       "lig_kodu": "ROM2",
-      "oran_1": "1.22",
-      "oran_X": "3.86",
-      "oran_2": "6.28",
+      "oran_1": "1.21",
+      "oran_X": "4.02",
+      "oran_2": "6.35",
       "skor": ""
     },
     {
@@ -974,9 +974,9 @@
       "lig_ulke": "Bolivya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "BOLİ",
-      "oran_1": "1.66",
-      "oran_X": "3.33",
-      "oran_2": "3.04",
+      "oran_1": "1.51",
+      "oran_X": "3.43",
+      "oran_2": "3.57",
       "skor": ""
     },
     {
@@ -987,9 +987,9 @@
       "lig_ulke": "Bolivya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "BOLİ",
-      "oran_1": "1.32",
-      "oran_X": "3.80",
-      "oran_2": "4.70",
+      "oran_1": "1.35",
+      "oran_X": "3.77",
+      "oran_2": "4.35",
       "skor": ""
     },
     {
@@ -1000,9 +1000,9 @@
       "lig_ulke": "Tunus",
       "lig_adi": "2.Lig Grup A",
       "lig_kodu": "TUN2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.71",
+      "oran_X": "2.95",
+      "oran_2": "3.82",
       "skor": ""
     },
     {
@@ -1026,9 +1026,9 @@
       "lig_ulke": "Tayland",
       "lig_adi": "2.Lig",
       "lig_kodu": "TAY1",
-      "oran_1": "3.31",
-      "oran_X": "3.19",
-      "oran_2": "1.61",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
       "skor": ""
     },
     {
@@ -1039,9 +1039,9 @@
       "lig_ulke": "Kenya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KEN",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.54",
+      "oran_X": "3.05",
+      "oran_2": "3.94",
       "skor": ""
     },
     {
@@ -1052,9 +1052,9 @@
       "lig_ulke": "Kenya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KEN",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "2.63",
+      "oran_X": "2.78",
+      "oran_2": "2.03",
       "skor": ""
     },
     {
@@ -1065,9 +1065,9 @@
       "lig_ulke": "Kenya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KEN",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "2.22",
+      "oran_X": "2.59",
+      "oran_2": "2.52",
       "skor": ""
     },
     {
@@ -1078,9 +1078,9 @@
       "lig_ulke": "Kenya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KEN",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "4.33",
+      "oran_X": "3.39",
+      "oran_2": "1.41",
       "skor": ""
     },
     {
@@ -1182,9 +1182,9 @@
       "lig_ulke": "Bulgaristan",
       "lig_adi": "2.Lig",
       "lig_kodu": "BULB",
-      "oran_1": "1.31",
-      "oran_X": "3.45",
-      "oran_2": "5.47",
+      "oran_1": "1.28",
+      "oran_X": "3.57",
+      "oran_2": "5.71",
       "skor": ""
     },
     {
@@ -1195,9 +1195,9 @@
       "lig_ulke": "Bulgaristan",
       "lig_adi": "2.Lig",
       "lig_kodu": "BULB",
-      "oran_1": "2.14",
+      "oran_1": "2.03",
       "oran_X": "3.04",
-      "oran_2": "2.28",
+      "oran_2": "2.43",
       "skor": ""
     },
     {
@@ -1208,9 +1208,9 @@
       "lig_ulke": "Bulgaristan",
       "lig_adi": "2.Lig",
       "lig_kodu": "BULB",
-      "oran_1": "1.52",
-      "oran_X": "3.25",
-      "oran_2": "3.76",
+      "oran_1": "1.49",
+      "oran_X": "3.28",
+      "oran_2": "3.85",
       "skor": ""
     },
     {
@@ -1396,6 +1396,58 @@
       "skor": ""
     },
     {
+      "mac_id": 4583492,
+      "saat": "13:30",
+      "ev_sahibi": "Debre Birhan Ketema",
+      "misafir": "Arba Minch Kenema",
+      "lig_ulke": "Etiyopya",
+      "lig_adi": "Yüksek Lig",
+      "lig_kodu": "ETİY",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": ""
+    },
+    {
+      "mac_id": 4583493,
+      "saat": "15:30",
+      "ev_sahibi": "Bishoftu Ketema",
+      "misafir": "Dese Ketema",
+      "lig_ulke": "Etiyopya",
+      "lig_adi": "Yüksek Lig",
+      "lig_kodu": "ETİY",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": ""
+    },
+    {
+      "mac_id": 4583494,
+      "saat": "16:00",
+      "ev_sahibi": "Burayou",
+      "misafir": "Menge Belashangul",
+      "lig_ulke": "Etiyopya",
+      "lig_adi": "Yüksek Lig",
+      "lig_kodu": "ETİY",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": ""
+    },
+    {
+      "mac_id": 4583495,
+      "saat": "18:00",
+      "ev_sahibi": "Yeka Kifle Ketema",
+      "misafir": "Melka Nono Kefleketema",
+      "lig_ulke": "Etiyopya",
+      "lig_adi": "Yüksek Lig",
+      "lig_kodu": "ETİY",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": ""
+    },
+    {
       "mac_id": 4522944,
       "saat": "19:00",
       "ev_sahibi": "Fuzinar U19",
@@ -1468,9 +1520,9 @@
       "lig_ulke": "Etiyopya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ETH",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "2.45",
+      "oran_X": "2.40",
+      "oran_2": "2.45",
       "skor": ""
     },
     {
@@ -1481,9 +1533,9 @@
       "lig_ulke": "Etiyopya",
       "lig_adi": "Premier Lig",
       "lig_kodu": "ETH",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.79",
+      "oran_X": "2.65",
+      "oran_2": "3.35",
       "skor": ""
     },
     {
@@ -1578,23 +1630,23 @@
       "skor": ""
     },
     {
-      "mac_id": 4581994,
-      "saat": "19:00",
-      "ev_sahibi": "Al Ittihad",
-      "misafir": "Al Shabab Manama",
-      "lig_ulke": "Bahreyn",
-      "lig_adi": "2.Lig",
-      "lig_kodu": "BAH2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": ""
-    },
-    {
       "mac_id": 4581995,
       "saat": "19:00",
       "ev_sahibi": "Al Tadamun Buri",
       "misafir": "Bahrain SC",
+      "lig_ulke": "Bahreyn",
+      "lig_adi": "2.Lig",
+      "lig_kodu": "BAH2",
+      "oran_1": "4.78",
+      "oran_X": "3.65",
+      "oran_2": "1.34",
+      "skor": ""
+    },
+    {
+      "mac_id": 4581994,
+      "saat": "19:00",
+      "ev_sahibi": "Al Ittihad",
+      "misafir": "Al Shabab Manama",
       "lig_ulke": "Bahreyn",
       "lig_adi": "2.Lig",
       "lig_kodu": "BAH2",
@@ -1611,9 +1663,9 @@
       "lig_ulke": "Belçika",
       "lig_adi": "Reserve Pro Lig",
       "lig_kodu": "BERSV",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.34",
+      "oran_X": "3.98",
+      "oran_2": "4.16",
       "skor": ""
     },
     {
