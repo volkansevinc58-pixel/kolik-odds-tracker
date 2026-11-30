@@ -35,7 +35,6 @@ def fetch_mackolik_data(date_str, mode):
                     ev_sahibi = row[2] if len(row) > 2 else None
                     misafir = row[4] if len(row) > 4 else None
                     
-                    # Ertelenmiş veya hatalı maçları atla
                     if not ev_sahibi or not misafir or misafir == "Ert.":
                         continue
                     
@@ -68,7 +67,6 @@ def fetch_mackolik_data(date_str, mode):
                     }
                     
                     # SKOR ÇEKME MANTIĞI (DÜZELTİLDİ)
-                    # Skor row[7]'de metin olarak duruyor (örn: "3-0")
                     if mode == 'closing':
                         match_info["skor"] = row[7] if len(row) > 7 else ""
                     else:
