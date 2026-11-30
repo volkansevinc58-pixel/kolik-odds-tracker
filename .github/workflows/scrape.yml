@@ -35,7 +35,7 @@ jobs:
           YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
           
           # Açılış oranlarını çek (Yarın için)
-          python scraper.py $TOMORROW opening
+          python scraper.py 2026-11-29
           
           # Kapanış oranlarını ve skorları çek (Dün için)
           python scraper.py $YESTERDAY closing
