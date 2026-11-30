@@ -5,11 +5,9 @@ permissions:
 
 on:
   schedule:
-    # Türkiye saati 23:59 (UTC 20:59) - Ertesi günün açılış oranları
-    - cron: '59 20 * * *'
-    # Türkiye saati 08:30 (UTC 05:30) - Önceki günün kapanış oranları ve skorları
-    - cron: '30 5 * * *'
-  workflow_dispatch: # Manuel test için
+    - cron: '59 20 * * *' # 23:59 TR (Açılış)
+    - cron: '0 8 * * *'    # 11:00 TR (Kapanış - maçlar bitsin diye biraz geç)
+  workflow_dispatch:
 
 jobs:
   scrape-data:
@@ -28,16 +26,12 @@ jobs:
       - name: Türkiye Saatini Ayarla
         run: echo "TZ=Europe/Istanbul" >> $GITHUB_ENV
         
-      - name: Veriyi Çek ve Kaydet
+      - name: Veriyi Çek ve Kaydet (CSV)
         run: |
-          # Sistem saati Türkiye'ye ayarlandığı için dün ve yarın sorunsuz hesaplanır
           TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
           YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
           
-          # Açılış oranlarını çek (Yarın için)
-          python scraper.py 2026-11-29
-          
-          # Kapanış oranlarını ve skorları çek (Dün için)
+          python scraper.py $TOMORROW opening
           python scraper.py $YESTERDAY closing
           
       - name: Analiz Motorunu Çalıştır
@@ -48,5 +42,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "Otomatik veri ve analiz güncellemesi: $(date -u +%Y-%m-%d)"
+          git diff --staged --quiet || git commit -m "Otomatik CSV güncellemesi: $(date -u +%Y-%m-%d)"
           git push
