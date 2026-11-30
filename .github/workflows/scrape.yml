@@ -30,10 +30,14 @@ jobs:
         
       - name: Veriyi Çek ve Kaydet
         run: |
+          # Sistem saati Türkiye'ye ayarlandığı için dün ve yarın sorunsuz hesaplanır
           TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
           YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
           
-          python scraper.py 2026-11-29
+          # Açılış oranlarını çek (Yarın için)
+          python scraper.py $TOMORROW opening
+          
+          # Kapanış oranlarını ve skorları çek (Dün için)
           python scraper.py $YESTERDAY closing
           
       - name: Analiz Motorunu Çalıştır
