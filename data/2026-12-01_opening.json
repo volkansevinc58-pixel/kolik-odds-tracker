@@ -351,8 +351,8 @@
       "lig_adi": "KNVB Kupası 2.Tur",
       "lig_kodu": "HOK",
       "oran_1": "1.00",
-      "oran_X": "7.03",
-      "oran_2": "11.30",
+      "oran_X": "6.99",
+      "oran_2": "11.20",
       "skor": ""
     },
     {
@@ -364,7 +364,7 @@
       "lig_adi": "KNVB Kupası 2.Tur",
       "lig_kodu": "HOK",
       "oran_1": "1.00",
-      "oran_X": "8.35",
+      "oran_X": "10.30",
       "oran_2": "17.35",
       "skor": ""
     },
@@ -376,9 +376,9 @@
       "lig_ulke": "Hollanda",
       "lig_adi": "KNVB Kupası 2.Tur",
       "lig_kodu": "HOK",
-      "oran_1": "2.96",
-      "oran_X": "3.15",
-      "oran_2": "1.73",
+      "oran_1": "2.86",
+      "oran_X": "3.13",
+      "oran_2": "1.77",
       "skor": ""
     },
     {
@@ -390,8 +390,8 @@
       "lig_adi": "KNVB Kupası 2.Tur",
       "lig_kodu": "HOK",
       "oran_1": "1.00",
-      "oran_X": "6.59",
-      "oran_2": "12.10",
+      "oran_X": "6.69",
+      "oran_2": "10.95",
       "skor": ""
     },
     {
@@ -481,7 +481,7 @@
       "lig_adi": "Kupa Grup B",
       "lig_kodu": "ROMK",
       "oran_1": "17.35",
-      "oran_X": "9.63",
+      "oran_X": "10.75",
       "oran_2": "1.00",
       "skor": ""
     },
@@ -506,9 +506,9 @@
       "lig_ulke": "Romanya",
       "lig_adi": "Kupa Grup C",
       "lig_kodu": "ROMK",
-      "oran_1": "2.00",
-      "oran_X": "3.05",
-      "oran_2": "2.46",
+      "oran_1": "1.45",
+      "oran_X": "3.51",
+      "oran_2": "3.88",
       "skor": ""
     },
     {
@@ -1130,9 +1130,9 @@
       "lig_ulke": "Kuveyt",
       "lig_adi": "Premier Lig",
       "lig_kodu": "KUV",
-      "oran_1": "1.21",
-      "oran_X": "4.21",
-      "oran_2": "6.00",
+      "oran_1": "1.17",
+      "oran_X": "4.47",
+      "oran_2": "6.43",
       "skor": ""
     },
     {
@@ -1377,9 +1377,9 @@
       "lig_ulke": "İngiltere",
       "lig_adi": "Professional Development Lig",
       "lig_kodu": "INGPDL",
-      "oran_1": "1.28",
-      "oran_X": "4.68",
-      "oran_2": "4.10",
+      "oran_1": "1.23",
+      "oran_X": "4.82",
+      "oran_2": "4.64",
       "skor": ""
     },
     {
@@ -1702,35 +1702,9 @@
       "lig_ulke": "Katar",
       "lig_adi": "2.Lig",
       "lig_kodu": "KATQ",
-      "oran_1": "1.54",
-      "oran_X": "3.57",
-      "oran_2": "3.30",
-      "skor": ""
-    },
-    {
-      "mac_id": 4547692,
-      "saat": "16:00",
-      "ev_sahibi": "BUL",
-      "misafir": "Kigezi Home Boyz",
-      "lig_ulke": "Uganda",
-      "lig_adi": "Premier Lig",
-      "lig_kodu": "UGA",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": ""
-    },
-    {
-      "mac_id": 4547738,
-      "saat": "16:00",
-      "ev_sahibi": "Kitara",
-      "misafir": "Maroons",
-      "lig_ulke": "Uganda",
-      "lig_adi": "Premier Lig",
-      "lig_kodu": "UGA",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "1.53",
+      "oran_X": "3.50",
+      "oran_2": "3.41",
       "skor": ""
     },
     {
@@ -1741,9 +1715,35 @@
       "lig_ulke": "Uganda",
       "lig_adi": "Premier Lig",
       "lig_kodu": "UGA",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "3.34",
+      "oran_X": "2.78",
+      "oran_2": "1.74",
+      "skor": ""
+    },
+    {
+      "mac_id": 4547692,
+      "saat": "16:00",
+      "ev_sahibi": "BUL",
+      "misafir": "Kigezi Home Boyz",
+      "lig_ulke": "Uganda",
+      "lig_adi": "Premier Lig",
+      "lig_kodu": "UGA",
+      "oran_1": "1.08",
+      "oran_X": "4.58",
+      "oran_2": "10.40",
+      "skor": ""
+    },
+    {
+      "mac_id": 4547738,
+      "saat": "16:00",
+      "ev_sahibi": "Kitara",
+      "misafir": "Maroons",
+      "lig_ulke": "Uganda",
+      "lig_adi": "Premier Lig",
+      "lig_kodu": "UGA",
+      "oran_1": "1.23",
+      "oran_X": "3.65",
+      "oran_2": "6.87",
       "skor": ""
     },
     {
@@ -1754,9 +1754,9 @@
       "lig_ulke": "Uganda",
       "lig_adi": "Premier Lig",
       "lig_kodu": "UGA",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
+      "oran_1": "5.24",
+      "oran_X": "3.18",
+      "oran_2": "1.37",
       "skor": ""
     },
     {

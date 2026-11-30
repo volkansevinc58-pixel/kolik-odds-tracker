@@ -1,8 +1,8 @@
 {
-  "analysis_date": "2026-11-30 19:21:42",
+  "analysis_date": "2026-11-30 20:17:36",
   "status": "success",
   "total_analyzed_matches": 146,
-  "value_bets_found": 55,
+  "value_bets_found": 60,
   "top_bets": [
     {
       "mac_id": 4579595,
@@ -85,6 +85,16 @@
       "guven_skoru": 92.59
     },
     {
+      "mac_id": 4547692,
+      "lig": "Premier Lig",
+      "saat": "16:00",
+      "ev_sahibi": "BUL",
+      "misafir": "Kigezi Home Boyz",
+      "tahmin": "MS-1",
+      "oran": 1.08,
+      "guven_skoru": 92.59
+    },
+    {
       "mac_id": 4578084,
       "lig": "DFB Kupası Son 16 Turu",
       "saat": "20:00",
@@ -135,6 +145,16 @@
       "guven_skoru": 85.47
     },
     {
+      "mac_id": 4545744,
+      "lig": "Premier Lig",
+      "saat": "19:35",
+      "ev_sahibi": "Al Kuwait",
+      "misafir": "Al Salmiyah",
+      "tahmin": "MS-1",
+      "oran": 1.17,
+      "guven_skoru": 85.47
+    },
+    {
       "mac_id": 4582279,
       "lig": "Kral Kupası 2.Tur",
       "saat": "23:00",
@@ -175,16 +195,6 @@
       "guven_skoru": 82.64
     },
     {
-      "mac_id": 4545744,
-      "lig": "Premier Lig",
-      "saat": "19:35",
-      "ev_sahibi": "Al Kuwait",
-      "misafir": "Al Salmiyah",
-      "tahmin": "MS-1",
-      "oran": 1.21,
-      "guven_skoru": 82.64
-    },
-    {
       "mac_id": 4540689,
       "lig": "Professional Development Lig",
       "saat": "16:00",
@@ -193,16 +203,6 @@
       "tahmin": "MS-1",
       "oran": 1.21,
       "guven_skoru": 82.64
-    },
-    {
-      "mac_id": 4578087,
-      "lig": "DFB Kupası Son 16 Turu",
-      "saat": "22:45",
-      "ev_sahibi": "Mönchengladbach",
-      "misafir": "Darmstadt 98",
-      "tahmin": "MS-1",
-      "oran": 1.25,
-      "guven_skoru": 80.0
     }
   ]
 }
