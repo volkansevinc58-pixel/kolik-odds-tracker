@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "mode": "closing",
   "status": "success",
-  "match_count": 451,
+  "match_count": 455,
   "matches": [
     {
       "mac_id": 4542766,
@@ -1042,7 +1042,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": "MS - 0-0"
+      "skor": "Hük. - 0-0"
     },
     {
       "mac_id": 4582268,
@@ -1120,33 +1120,7 @@
       "oran_1": "3.64",
       "oran_X": "3.53",
       "oran_2": "1.47",
-      "skor": "MS - 0-0"
-    },
-    {
-      "mac_id": 4582242,
-      "saat": "17:00",
-      "ev_sahibi": "Biesheim",
-      "misafir": "Racing Besançon",
-      "lig_ulke": "Fransa",
-      "lig_adi": "Kupa 8.Tur",
-      "lig_kodu": "FRK",
-      "oran_1": "2.13",
-      "oran_X": "2.60",
-      "oran_2": "2.63",
-      "skor": "MS - 0-0"
-    },
-    {
-      "mac_id": 4582273,
-      "saat": "17:00",
-      "ev_sahibi": "US Marseille Endoume",
-      "misafir": "Frejus St-Raphael",
-      "lig_ulke": "Fransa",
-      "lig_adi": "Kupa 8.Tur",
-      "lig_kodu": "FRK",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "MS - 0-0"
+      "skor": "Pen - 0-0"
     },
     {
       "mac_id": 4582274,
@@ -1160,6 +1134,32 @@
       "oran_X": "2.93",
       "oran_2": "2.02",
       "skor": "MS - 1-1"
+    },
+    {
+      "mac_id": 4582242,
+      "saat": "17:00",
+      "ev_sahibi": "Biesheim",
+      "misafir": "Racing Besançon",
+      "lig_ulke": "Fransa",
+      "lig_adi": "Kupa 8.Tur",
+      "lig_kodu": "FRK",
+      "oran_1": "2.13",
+      "oran_X": "2.60",
+      "oran_2": "2.63",
+      "skor": "Pen - 0-0"
+    },
+    {
+      "mac_id": 4582273,
+      "saat": "17:00",
+      "ev_sahibi": "US Marseille Endoume",
+      "misafir": "Frejus St-Raphael",
+      "lig_ulke": "Fransa",
+      "lig_adi": "Kupa 8.Tur",
+      "lig_kodu": "FRK",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4582275,
@@ -1341,7 +1341,7 @@
       "oran_1": "1.90",
       "oran_X": "2.81",
       "oran_2": "3.28",
-      "skor": "MS - 0-0"
+      "skor": "Pen - 0-0"
     },
     {
       "mac_id": 4582310,
@@ -1367,7 +1367,7 @@
       "oran_1": "1.31",
       "oran_X": "3.72",
       "oran_2": "6.44",
-      "skor": "MS - 1-1"
+      "skor": "Pen - 1-1"
     },
     {
       "mac_id": 4583496,
@@ -1484,19 +1484,6 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": "Ert. - "
-    },
-    {
-      "mac_id": 4476064,
-      "saat": "18:00",
-      "ev_sahibi": "Septemvri Sofia",
-      "misafir": "Levski Sofia",
-      "lig_ulke": "Bulgaristan",
-      "lig_adi": "1.Lig",
-      "lig_kodu": "BUL1",
-      "oran_1": "7.14",
-      "oran_X": "4.11",
-      "oran_2": "1.18",
       "skor": "Ert. - "
     },
     {
@@ -1708,19 +1695,6 @@
       "skor": "MS - 2-1"
     },
     {
-      "mac_id": 4454492,
-      "saat": "13:00",
-      "ev_sahibi": "Slavia Mozyr",
-      "misafir": "Dinamo Brest",
-      "lig_ulke": "Belarus",
-      "lig_adi": "Premier Lig",
-      "lig_kodu": "BLR",
-      "oran_1": "2.94",
-      "oran_X": "2.98",
-      "oran_2": "1.80",
-      "skor": "MS - 0-1"
-    },
-    {
       "mac_id": 4454496,
       "saat": "13:00",
       "ev_sahibi": "Neman Grodno",
@@ -1744,6 +1718,19 @@
       "oran_1": "1.69",
       "oran_X": "3.06",
       "oran_2": "3.16",
+      "skor": "MS - 0-1"
+    },
+    {
+      "mac_id": 4454492,
+      "saat": "13:00",
+      "ev_sahibi": "Slavia Mozyr",
+      "misafir": "Dinamo Brest",
+      "lig_ulke": "Belarus",
+      "lig_adi": "Premier Lig",
+      "lig_kodu": "BLR",
+      "oran_1": "2.94",
+      "oran_X": "2.98",
+      "oran_2": "1.80",
       "skor": "MS - 0-1"
     },
     {
@@ -1786,19 +1773,6 @@
       "skor": "MS - 2-0"
     },
     {
-      "mac_id": 4539657,
-      "saat": "16:00",
-      "ev_sahibi": "Jeunesse Sportive Omrane",
-      "misafir": "Monastir",
-      "lig_ulke": "Tunus",
-      "lig_adi": "1.Lig",
-      "lig_kodu": "TUN1",
-      "oran_1": "2.86",
-      "oran_X": "2.43",
-      "oran_2": "2.12",
-      "skor": "MS - 0-2"
-    },
-    {
       "mac_id": 4539656,
       "saat": "16:00",
       "ev_sahibi": "Hammam-Lif",
@@ -1810,6 +1784,19 @@
       "oran_X": "2.39",
       "oran_2": "3.37",
       "skor": "MS - 1-1"
+    },
+    {
+      "mac_id": 4539657,
+      "saat": "16:00",
+      "ev_sahibi": "Jeunesse Sportive Omrane",
+      "misafir": "Monastir",
+      "lig_ulke": "Tunus",
+      "lig_adi": "1.Lig",
+      "lig_kodu": "TUN1",
+      "oran_1": "2.86",
+      "oran_X": "2.43",
+      "oran_2": "2.12",
+      "skor": "MS - 0-2"
     },
     {
       "mac_id": 4574650,
@@ -2696,19 +2683,6 @@
       "skor": "MS - 1-0"
     },
     {
-      "mac_id": 4507660,
-      "saat": "16:00",
-      "ev_sahibi": "VfR Mannheim",
-      "misafir": "FSV Frankfurt",
-      "lig_ulke": "Almanya",
-      "lig_adi": "Bölgesel Lig Güney Batı",
-      "lig_kodu": "ALMBÖL",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "MS - 1-0"
-    },
-    {
       "mac_id": 4507656,
       "saat": "16:00",
       "ev_sahibi": "Lehnerz",
@@ -2720,6 +2694,19 @@
       "oran_X": "0.00",
       "oran_2": "0.00",
       "skor": "Ert. - "
+    },
+    {
+      "mac_id": 4507660,
+      "saat": "16:00",
+      "ev_sahibi": "VfR Mannheim",
+      "misafir": "FSV Frankfurt",
+      "lig_ulke": "Almanya",
+      "lig_adi": "Bölgesel Lig Güney Batı",
+      "lig_kodu": "ALMBÖL",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 1-0"
     },
     {
       "mac_id": 4507042,
@@ -3141,7 +3128,7 @@
       "mac_id": 4495234,
       "saat": "13:00",
       "ev_sahibi": "CD Guadalajara",
-      "misafir": "Atlético Paso",
+      "misafir": "Atletico Paso",
       "lig_ulke": "İspanya",
       "lig_adi": "2. Lig RFEF Grup 5",
       "lig_kodu": "İS4",
@@ -3476,19 +3463,6 @@
       "skor": "MS - 2-0"
     },
     {
-      "mac_id": 4477915,
-      "saat": "15:00",
-      "ev_sahibi": "Borac Cacak",
-      "misafir": "Dubocica",
-      "lig_ulke": "Sırbistan",
-      "lig_adi": "1.Lig",
-      "lig_kodu": "SIRP",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "Ert. - "
-    },
-    {
       "mac_id": 4566899,
       "saat": "02:00",
       "ev_sahibi": "Auckland II",
@@ -3551,59 +3525,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
-    },
-    {
-      "mac_id": 4582477,
-      "saat": "16:00",
-      "ev_sahibi": "EGS Gafsa",
-      "misafir": "Stade Gabesien",
-      "lig_ulke": "Tunus",
-      "lig_adi": "2.Lig Grup B",
-      "lig_kodu": "TUN2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": " - "
-    },
-    {
-      "mac_id": 4582474,
-      "saat": "16:00",
-      "ev_sahibi": "Kairouan",
-      "misafir": "Moknine",
-      "lig_ulke": "Tunus",
-      "lig_adi": "2.Lig Grup B",
-      "lig_kodu": "TUN2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": " - "
-    },
-    {
-      "mac_id": 4582476,
-      "saat": "16:00",
-      "ev_sahibi": "Kasserine",
-      "misafir": "Jendouba Sports",
-      "lig_ulke": "Tunus",
-      "lig_adi": "2.Lig Grup B",
-      "lig_kodu": "TUN2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": " - "
-    },
-    {
-      "mac_id": 4582473,
-      "saat": "16:00",
-      "ev_sahibi": "Olympique Du Kef",
-      "misafir": "Redeyef",
-      "lig_ulke": "Tunus",
-      "lig_adi": "2.Lig Grup B",
-      "lig_kodu": "TUN2",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4582472,
@@ -3629,6 +3551,58 @@
       "oran_1": "2.22",
       "oran_X": "2.89",
       "oran_2": "2.56",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4582477,
+      "saat": "16:00",
+      "ev_sahibi": "EGS Gafsa",
+      "misafir": "Stade Gabesien",
+      "lig_ulke": "Tunus",
+      "lig_adi": "2.Lig Grup B",
+      "lig_kodu": "TUN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4582474,
+      "saat": "16:00",
+      "ev_sahibi": "Kairouan",
+      "misafir": "Moknine",
+      "lig_ulke": "Tunus",
+      "lig_adi": "2.Lig Grup B",
+      "lig_kodu": "TUN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4582476,
+      "saat": "16:00",
+      "ev_sahibi": "Kasserine",
+      "misafir": "Jendouba Sports",
+      "lig_ulke": "Tunus",
+      "lig_adi": "2.Lig Grup B",
+      "lig_kodu": "TUN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4582473,
+      "saat": "16:00",
+      "ev_sahibi": "Olympique Du Kef",
+      "misafir": "Redeyef",
+      "lig_ulke": "Tunus",
+      "lig_adi": "2.Lig Grup B",
+      "lig_kodu": "TUN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
       "skor": "MS - 0-0"
     },
     {
@@ -3668,7 +3642,7 @@
       "oran_1": "1.92",
       "oran_X": "2.79",
       "oran_2": "2.82",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4564444,
@@ -3681,7 +3655,7 @@
       "oran_1": "17.30",
       "oran_X": "7.96",
       "oran_2": "1.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4539397,
@@ -3903,6 +3877,84 @@
       "oran_X": "2.26",
       "oran_2": "2.60",
       "skor": "MS - 1-1"
+    },
+    {
+      "mac_id": 4583583,
+      "saat": "13:00",
+      "ev_sahibi": "Kibera Soccer",
+      "misafir": "Soy United",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4583584,
+      "saat": "15:00",
+      "ev_sahibi": "Equity Bank",
+      "misafir": "MOFA",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4583585,
+      "saat": "15:00",
+      "ev_sahibi": "Kariobangi Sharks",
+      "misafir": "Gucha Stars",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4583586,
+      "saat": "15:00",
+      "ev_sahibi": "Kisumu All Stars",
+      "misafir": "Nairobi City Stars",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4583587,
+      "saat": "15:00",
+      "ev_sahibi": "Mfalme",
+      "misafir": "Talanta",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
+    },
+    {
+      "mac_id": 4583588,
+      "saat": "15:00",
+      "ev_sahibi": "Sofapaka",
+      "misafir": "Kibera Black Stars",
+      "lig_ulke": "Kenya",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "KEN2",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4523691,
@@ -4240,7 +4292,7 @@
       "oran_1": "3.50",
       "oran_X": "2.88",
       "oran_2": "1.67",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4540947,
@@ -4253,7 +4305,7 @@
       "oran_1": "3.62",
       "oran_X": "2.93",
       "oran_2": "1.62",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4540946,
@@ -4487,7 +4539,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4583489,
@@ -4500,7 +4552,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4583490,
@@ -4526,7 +4578,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4466014,
@@ -4568,19 +4620,6 @@
       "skor": "MS - 0-0"
     },
     {
-      "mac_id": 4466013,
-      "saat": "16:00",
-      "ev_sahibi": "Moyale Barracks",
-      "misafir": "Nyasa Big Bullets",
-      "lig_ulke": "Malavi",
-      "lig_adi": "Süper Lig",
-      "lig_kodu": "MALAS",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "MS - 0-0"
-    },
-    {
       "mac_id": 4466008,
       "saat": "16:00",
       "ev_sahibi": "Masters",
@@ -4592,6 +4631,19 @@
       "oran_X": "0.00",
       "oran_2": "0.00",
       "skor": "MS - 1-2"
+    },
+    {
+      "mac_id": 4466013,
+      "saat": "16:00",
+      "ev_sahibi": "Moyale Barracks",
+      "misafir": "Nyasa Big Bullets",
+      "lig_ulke": "Malavi",
+      "lig_adi": "Süper Lig",
+      "lig_kodu": "MALAS",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4562516,
@@ -4698,19 +4750,6 @@
       "skor": "Ert. - "
     },
     {
-      "mac_id": 4514593,
-      "saat": "18:00",
-      "ev_sahibi": "Mondorf-les-Bains",
-      "misafir": "Etzella Ettelbrück",
-      "lig_ulke": "Lüksemburg",
-      "lig_adi": "Ulusal Lig",
-      "lig_kodu": "LÜK",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "MS - 0-0"
-    },
-    {
       "mac_id": 4514597,
       "saat": "18:00",
       "ev_sahibi": "Jeunesse Esch",
@@ -4722,6 +4761,19 @@
       "oran_X": "0.00",
       "oran_2": "0.00",
       "skor": "MS - 1-1"
+    },
+    {
+      "mac_id": 4514593,
+      "saat": "18:00",
+      "ev_sahibi": "Mondorf-les-Bains",
+      "misafir": "Etzella Ettelbrück",
+      "lig_ulke": "Lüksemburg",
+      "lig_adi": "Ulusal Lig",
+      "lig_kodu": "LÜK",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4514596,
@@ -5010,19 +5062,6 @@
       "skor": "MS - 1-1"
     },
     {
-      "mac_id": 4570596,
-      "saat": "16:00",
-      "ev_sahibi": "Kansanshi Dynamos",
-      "misafir": "Makeni All Stars",
-      "lig_ulke": "Zambiya",
-      "lig_adi": "Süper Lig Grup A",
-      "lig_kodu": "ZAM",
-      "oran_1": "0.00",
-      "oran_X": "0.00",
-      "oran_2": "0.00",
-      "skor": "MS - 0-0"
-    },
-    {
       "mac_id": 4570464,
       "saat": "16:00",
       "ev_sahibi": "Power Dynamos",
@@ -5036,12 +5075,12 @@
       "skor": "MS - 1-0"
     },
     {
-      "mac_id": 4570534,
+      "mac_id": 4570596,
       "saat": "16:00",
-      "ev_sahibi": "Green Eagles",
-      "misafir": "Mufulira Wanderers",
+      "ev_sahibi": "Kansanshi Dynamos",
+      "misafir": "Makeni All Stars",
       "lig_ulke": "Zambiya",
-      "lig_adi": "Süper Lig Grup B",
+      "lig_adi": "Süper Lig Grup A",
       "lig_kodu": "ZAM",
       "oran_1": "0.00",
       "oran_X": "0.00",
@@ -5073,6 +5112,19 @@
       "oran_X": "2.64",
       "oran_2": "4.71",
       "skor": "MS - 1-0"
+    },
+    {
+      "mac_id": 4570534,
+      "saat": "16:00",
+      "ev_sahibi": "Green Eagles",
+      "misafir": "Mufulira Wanderers",
+      "lig_ulke": "Zambiya",
+      "lig_adi": "Süper Lig Grup B",
+      "lig_kodu": "ZAM",
+      "oran_1": "0.00",
+      "oran_X": "0.00",
+      "oran_2": "0.00",
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4512052,
@@ -5293,7 +5345,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4581617,
@@ -5306,7 +5358,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4581615,
@@ -5319,7 +5371,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4583332,
@@ -5358,7 +5410,7 @@
       "oran_1": "1.54",
       "oran_X": "2.91",
       "oran_2": "4.12",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4552636,
@@ -5371,7 +5423,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4552638,
@@ -5384,7 +5436,7 @@
       "oran_1": "0.00",
       "oran_X": "0.00",
       "oran_2": "0.00",
-      "skor": " - "
+      "skor": "MS - 0-0"
     },
     {
       "mac_id": 4564652,
@@ -5613,7 +5665,7 @@
       "ev_sahibi": "Vendee Challans",
       "misafir": "Nancy Basket",
       "lig_ulke": "Fransa",
-      "lig_adi": "Kupa Son 16 Turu",
+      "lig_adi": "Kupa 3.Tur",
       "lig_kodu": "FRK",
       "oran_1": "0.00",
       "oran_X": "0.00",
