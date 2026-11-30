@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-11-30 21:04:02",
+  "analysis_date": "2026-11-30 21:23:46",
   "status": "success",
   "total_analyzed_matches": 146,
   "value_bets_found": 60,
@@ -111,8 +111,8 @@
       "ev_sahibi": "Bayern Münih",
       "misafir": "Hertha Berlin",
       "tahmin": "MS-1",
-      "oran": 1.11,
-      "guven_skoru": 90.09
+      "oran": 1.12,
+      "guven_skoru": 89.29
     },
     {
       "mac_id": 4582280,
@@ -133,6 +133,16 @@
       "tahmin": "MS-2",
       "oran": 1.14,
       "guven_skoru": 87.72
+    },
+    {
+      "mac_id": 4579200,
+      "lig": "DBU Kupası Çeyrek Final",
+      "saat": "22:00",
+      "ev_sahibi": "Nykobing",
+      "misafir": "Brondby",
+      "tahmin": "MS-2",
+      "oran": 1.17,
+      "guven_skoru": 85.47
     },
     {
       "mac_id": 4545747,
@@ -163,16 +173,6 @@
       "tahmin": "MS-2",
       "oran": 1.18,
       "guven_skoru": 84.75
-    },
-    {
-      "mac_id": 4579200,
-      "lig": "DBU Kupası Çeyrek Final",
-      "saat": "22:00",
-      "ev_sahibi": "Nykobing",
-      "misafir": "Brondby",
-      "tahmin": "MS-2",
-      "oran": 1.19,
-      "guven_skoru": 84.03
     },
     {
       "mac_id": 4582283,
