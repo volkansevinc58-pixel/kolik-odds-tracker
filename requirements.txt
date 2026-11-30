@@ -1,3 +1,5 @@
 requests
+selenium
+webdriver-manager
+beautifulsoup4
 pandas
-curl_cffi
