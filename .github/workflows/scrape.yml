@@ -33,7 +33,7 @@ jobs:
           TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
           YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
           
-          python scraper.py $TOMORROW opening
+          python scraper.py 2026-11-29
           python scraper.py $YESTERDAY closing
           
       - name: Analiz Motorunu Çalıştır
