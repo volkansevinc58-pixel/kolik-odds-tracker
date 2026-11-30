@@ -12,19 +12,15 @@ from bs4 import BeautifulSoup
 def fetch_mackolik_data_selenium(date_str, mode):
     print(f"Selenium ile Maçkolik'ten veri çekiliyor: Tarih={date_str}, Mod={mode}")
     
-    # Tarih formatını Maçkolik'in istediği formata çevir (GG/AA/YYYY)
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d")
         formatted_date = dt.strftime("%d/%m/%Y")
     except:
         formatted_date = date_str
 
-    # Maçkolik'in ilgili sayfası (Örneğin: İddaa bülteni veya sonuçlar sayfası)
-    # Bu URL'nin doğru olduğundan emin olmak için manuel kontrol edilmeli.
-    # Şimdilik genel bir arama URL'si kullanıyoruz.
+    # Maçkolik'in canlı sonuçlar sayfası (URL değişebilir)
     url = f"https://www.mackolik.com/canli-sonuclar?date={formatted_date}"
 
-    # Chrome ayarları (Headless mod, yani arka planda çalışır)
     chrome_options = Options()
     chrome_options.add_argument("--headless")
     chrome_options.add_argument("--no-sandbox")
@@ -35,7 +31,6 @@ def fetch_mackolik_data_selenium(date_str, mode):
 
     driver = None
     try:
-        # WebDriver'ı başlat
         driver = webdriver.Chrome(options=chrome_options)
         driver.get(url)
 
@@ -44,31 +39,24 @@ def fetch_mackolik_data_selenium(date_str, mode):
             EC.presence_of_element_located((By.CLASS_NAME, "match-list"))
         )
 
-        # Sayfa kaynağını al ve BeautifulSoup ile parse et
         soup = BeautifulSoup(driver.page_source, 'html.parser')
-        
         matches = []
         
-        # Maçkolik'in HTML yapısına göre veriyi ayıkla
-        # NOT: Bu kısım Maçkolik'in mevcut HTML yapısına göre güncellenmelidir!
-        # Örnek olarak, maç satırlarını temsil eden bir class olduğunu varsayalım.
+        # Maçkolik HTML yapısına göre veri ayıklama (Bu kısım güncellenmeli!)
         match_rows = soup.find_all('div', class_='match-row') 
 
         for row in match_rows:
             try:
-                # Buradaki seçiciler (class isimleri) Maçkolik'in gerçek yapısına göre değiştirilmeli
+                # Buradaki class isimleri Maçkolik'in gerçek yapısına göre değiştirilmeli
                 home_team = row.find('span', class_='home-team').text.strip()
                 away_team = row.find('span', class_='away-team').text.strip()
                 score = row.find('span', class_='score').text.strip()
-                # Oranlar için de benzer şekilde seçiciler eklenmeli
-                # ...
                 
                 match_info = {
                     "Tarih": date_str,
                     "Ev": home_team,
                     "Deplasman": away_team,
                     "Skor": score,
-                    # Oranlar buraya eklenecek
                 }
                 matches.append(match_info)
             except Exception as e:
