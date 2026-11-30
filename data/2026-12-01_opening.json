@@ -364,7 +364,7 @@
       "lig_adi": "KNVB Kupası 2.Tur",
       "lig_kodu": "HOK",
       "oran_1": "1.00",
-      "oran_X": "10.30",
+      "oran_X": "11.00",
       "oran_2": "17.35",
       "skor": ""
     },
@@ -481,7 +481,7 @@
       "lig_adi": "Kupa Grup B",
       "lig_kodu": "ROMK",
       "oran_1": "17.35",
-      "oran_X": "10.75",
+      "oran_X": "12.35",
       "oran_2": "1.00",
       "skor": ""
     },
@@ -506,9 +506,9 @@
       "lig_ulke": "Romanya",
       "lig_adi": "Kupa Grup C",
       "lig_kodu": "ROMK",
-      "oran_1": "1.45",
-      "oran_X": "3.51",
-      "oran_2": "3.88",
+      "oran_1": "1.47",
+      "oran_X": "3.49",
+      "oran_2": "3.73",
       "skor": ""
     },
     {
@@ -1715,9 +1715,9 @@
       "lig_ulke": "Uganda",
       "lig_adi": "Premier Lig",
       "lig_kodu": "UGA",
-      "oran_1": "3.34",
-      "oran_X": "2.78",
-      "oran_2": "1.74",
+      "oran_1": "3.53",
+      "oran_X": "2.83",
+      "oran_2": "1.67",
       "skor": ""
     },
     {
