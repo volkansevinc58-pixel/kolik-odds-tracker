@@ -35,6 +35,7 @@ def fetch_mackolik_data(date_str, mode):
                     ev_sahibi = row[2] if len(row) > 2 else None
                     misafir = row[4] if len(row) > 4 else None
                     
+                    # Ertelenmiş veya hatalı maçları atla
                     if not ev_sahibi or not misafir or misafir == "Ert.":
                         continue
                     
@@ -66,8 +67,18 @@ def fetch_mackolik_data(date_str, mode):
                         "oran_2": row[20] if len(row) > 20 else None,
                     }
                     
-                    if mode == 'closing' and len(row) > 7:
-                        match_info["skor"] = f"{row[6]} - {row[7]}"
+                    # SKOR ÇEKME MANTIĞI (Kapanış modu için)
+                    if mode == 'closing':
+                        # Maç bitti mi kontrolü (row[5] durum kodu, 9: Ertelenmiş, vs.)
+                        # Skoru daha geniş bir aralıkta arayalım
+                        skor_bulundu = False
+                        for i in range(6, 12):
+                            if len(row) > i and isinstance(row[i], str) and "-" in row[i]:
+                                match_info["skor"] = row[i]
+                                skor_bulundu = True
+                                break
+                        if not skor_bulundu:
+                            match_info["skor"] = ""
                     else:
                         match_info["skor"] = ""
                         
