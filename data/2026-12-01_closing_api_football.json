@@ -1,0 +1,2051 @@
+{
+  "date": "2026-12-01",
+  "mode": "closing",
+  "status": "success",
+  "match_count": 227,
+  "matches": [
+    {
+      "mac_id": 1653630,
+      "tarih": "2026-12-01",
+      "saat": "00:00",
+      "ev_sahibi": "Dendele",
+      "misafir": "Funkbol",
+      "lig": "Kings Cup",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1647137,
+      "tarih": "2026-12-01",
+      "saat": "00:30",
+      "ev_sahibi": "River Plate",
+      "misafir": "La Fama",
+      "lig": "Division di Honor",
+      "skor": "0 - 6"
+    },
+    {
+      "mac_id": 1653346,
+      "tarih": "2026-12-01",
+      "saat": "01:00",
+      "ev_sahibi": "Arnett Gardens",
+      "misafir": "Chapelton",
+      "lig": "Premier League",
+      "skor": "3 - 0"
+    },
+    {
+      "mac_id": 1650867,
+      "tarih": "2026-12-01",
+      "saat": "07:00",
+      "ev_sahibi": "Thailand W",
+      "misafir": "Malawi W",
+      "lig": "Friendlies Women",
+      "skor": "2 - 8"
+    },
+    {
+      "mac_id": 1635025,
+      "tarih": "2026-12-01",
+      "saat": "08:30",
+      "ev_sahibi": "Bóng đá Huế",
+      "misafir": "Pho Hien",
+      "lig": "V.League 2",
+      "skor": "0 - 5"
+    },
+    {
+      "mac_id": 1635026,
+      "tarih": "2026-12-01",
+      "saat": "08:30",
+      "ev_sahibi": "Long An",
+      "misafir": "Lam Dong",
+      "lig": "V.League 2",
+      "skor": "2 - 3"
+    },
+    {
+      "mac_id": 1640235,
+      "tarih": "2026-12-01",
+      "saat": "08:30",
+      "ev_sahibi": "Bangladesh Police",
+      "misafir": "Mohammedan Dhaka",
+      "lig": "Federation Cup",
+      "skor": "2 - 4"
+    },
+    {
+      "mac_id": 1640236,
+      "tarih": "2026-12-01",
+      "saat": "08:30",
+      "ev_sahibi": "Bashundhara Kings",
+      "misafir": "Arambagh",
+      "lig": "Federation Cup",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1640237,
+      "tarih": "2026-12-01",
+      "saat": "08:30",
+      "ev_sahibi": "PWD Sports Club",
+      "misafir": "Dhaka Wanderers",
+      "lig": "Federation Cup",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1648047,
+      "tarih": "2026-12-01",
+      "saat": "09:30",
+      "ev_sahibi": "Lecce U20",
+      "misafir": "Cagliari U20",
+      "lig": "Coppa Italia Primavera",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1605143,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "BKMA II",
+      "misafir": "Ararat-Armenia II",
+      "lig": "First League",
+      "skor": "4 - 2"
+    },
+    {
+      "mac_id": 1629991,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Kashiwa Reysol",
+      "misafir": "Công An Nhân Dân",
+      "lig": "AFC Champions League Elite",
+      "skor": "5 - 0"
+    },
+    {
+      "mac_id": 1629992,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Pohang Steelers",
+      "misafir": "SHANGHAI SIPG",
+      "lig": "AFC Champions League Elite",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1629993,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Vissel Kobe",
+      "misafir": "Newcastle Jets",
+      "lig": "AFC Champions League Elite",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1648046,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Lazio U20",
+      "misafir": "Cremonese U19",
+      "lig": "Coppa Italia Primavera",
+      "skor": "3 - 0"
+    },
+    {
+      "mac_id": 1648464,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Karvan",
+      "misafir": "Zira",
+      "lig": "Cup",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1649096,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Nilüfer Belediye",
+      "misafir": "Rizespor",
+      "lig": "Türkiye Kupası",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1651400,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "England U19 W",
+      "misafir": "Denmark U19 W",
+      "lig": "Friendlies Women",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1653461,
+      "tarih": "2026-12-01",
+      "saat": "10:00",
+      "ev_sahibi": "Latvia W",
+      "misafir": "Faroe Islands W",
+      "lig": "Friendlies Women",
+      "skor": "5 - 0"
+    },
+    {
+      "mac_id": 1646641,
+      "tarih": "2026-12-01",
+      "saat": "10:30",
+      "ev_sahibi": "Real Kashmir",
+      "misafir": "Samaleswari SC",
+      "lig": "I-League",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1649089,
+      "tarih": "2026-12-01",
+      "saat": "10:30",
+      "ev_sahibi": "Bandırmaspor",
+      "misafir": "Ankaraspor",
+      "lig": "Türkiye Kupası",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1649104,
+      "tarih": "2026-12-01",
+      "saat": "10:30",
+      "ev_sahibi": "Manisa F.K.",
+      "misafir": "Sebat Gençlikspor",
+      "lig": "Türkiye Kupası",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1649106,
+      "tarih": "2026-12-01",
+      "saat": "10:30",
+      "ev_sahibi": "Şanlıurfaspor",
+      "misafir": "Ümraniyespor",
+      "lig": "Türkiye Kupası",
+      "skor": "0 - 7"
+    },
+    {
+      "mac_id": 1652998,
+      "tarih": "2026-12-01",
+      "saat": "10:30",
+      "ev_sahibi": "Myanmar W",
+      "misafir": "Hong Kong W",
+      "lig": "Friendlies Women",
+      "skor": "4 - 2"
+    },
+    {
+      "mac_id": 1551501,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Skopje",
+      "misafir": "Shkëndija Haraçinë",
+      "lig": "First League",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1598753,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Academico Viseu U23",
+      "misafir": "Santa Clara U23",
+      "lig": "Liga Revelação U23",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1598756,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Gil Vicente U23",
+      "misafir": "Torreense U23",
+      "lig": "Liga Revelação U23",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1598759,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Marítimo U23",
+      "misafir": "Farense U23",
+      "lig": "Liga Revelação U23",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1605175,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Olympia Yerevan",
+      "misafir": "Ararat II",
+      "lig": "First League",
+      "skor": "5 - 1"
+    },
+    {
+      "mac_id": 1635027,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Hung Yen",
+      "misafir": "Văn Hiến",
+      "lig": "V.League 2",
+      "skor": "4 - 0"
+    },
+    {
+      "mac_id": 1635028,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Thai Nguyen",
+      "misafir": "Xuan Thien Phu Tho",
+      "lig": "V.League 2",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1648202,
+      "tarih": "2026-12-01",
+      "saat": "11:00",
+      "ev_sahibi": "Avia Świdnik",
+      "misafir": "Gornik Zabrze",
+      "lig": "Cup",
+      "skor": ""
+    },
+    {
+      "mac_id": 1648457,
+      "tarih": "2026-12-01",
+      "saat": "11:30",
+      "ev_sahibi": "Ario Eslamshahr",
+      "misafir": "Niroye Zamini",
+      "lig": "Azadegan League",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1648458,
+      "tarih": "2026-12-01",
+      "saat": "11:30",
+      "ev_sahibi": "Mes Rafsanjan",
+      "misafir": "Fard Alborz",
+      "lig": "Azadegan League",
+      "skor": "3 - 3"
+    },
+    {
+      "mac_id": 1650868,
+      "tarih": "2026-12-01",
+      "saat": "11:30",
+      "ev_sahibi": "Singapore W",
+      "misafir": "Bangladesh W",
+      "lig": "Friendlies Women",
+      "skor": "1 - 5"
+    },
+    {
+      "mac_id": 1650869,
+      "tarih": "2026-12-01",
+      "saat": "11:35",
+      "ev_sahibi": "China W",
+      "misafir": "Albania W",
+      "lig": "Friendlies Women",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1634388,
+      "tarih": "2026-12-01",
+      "saat": "11:50",
+      "ev_sahibi": "Al Nairyah",
+      "misafir": "Hetten FC",
+      "lig": "Division 2",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1551500,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Bregalnica Štip",
+      "misafir": "Sileks",
+      "lig": "First League",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1554235,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Metalac GM",
+      "misafir": "FK Vozdovac",
+      "lig": "Prva Liga",
+      "skor": ""
+    },
+    {
+      "mac_id": 1619200,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Sheffield Wednesday U21",
+      "misafir": "Barnsley U21",
+      "lig": "Professional Development League",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1645683,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Wathba",
+      "misafir": "Damascus Al-Ahli",
+      "lig": "Premier League",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1648388,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Persijap",
+      "misafir": "Persepam Madura Utd",
+      "lig": "League Cup Indonesia",
+      "skor": "2 - 5"
+    },
+    {
+      "mac_id": 1648389,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Isenmulang Kalteng",
+      "misafir": "RANS Nusantara",
+      "lig": "League Cup Indonesia",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1648466,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Sabah FA",
+      "misafir": "Imisli FK",
+      "lig": "Cup",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1649088,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Balıkesirspor",
+      "misafir": "İstanbulspor",
+      "lig": "Türkiye Kupası",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1653462,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Serbia W",
+      "misafir": "Hungary W",
+      "lig": "Friendlies Women",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1653463,
+      "tarih": "2026-12-01",
+      "saat": "12:00",
+      "ev_sahibi": "Tanzania W",
+      "misafir": "Kenya W",
+      "lig": "Friendlies Women",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1629994,
+      "tarih": "2026-12-01",
+      "saat": "12:15",
+      "ev_sahibi": "Beijing Guoan",
+      "misafir": "Ratchaburi",
+      "lig": "AFC Champions League Elite",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1629995,
+      "tarih": "2026-12-01",
+      "saat": "12:15",
+      "ev_sahibi": "Buriram United",
+      "misafir": "Kyoto Sanga",
+      "lig": "AFC Champions League Elite",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1629996,
+      "tarih": "2026-12-01",
+      "saat": "12:15",
+      "ev_sahibi": "Johor Darul Takzim FC",
+      "misafir": "Daejeon Citizen",
+      "lig": "AFC Champions League Elite",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1604078,
+      "tarih": "2026-12-01",
+      "saat": "12:20",
+      "ev_sahibi": "Al Bukayriyah",
+      "misafir": "Al Ula",
+      "lig": "Division 1",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1604079,
+      "tarih": "2026-12-01",
+      "saat": "12:20",
+      "ev_sahibi": "Al Taee",
+      "misafir": "Al Jabalain",
+      "lig": "Division 1",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1604075,
+      "tarih": "2026-12-01",
+      "saat": "12:25",
+      "ev_sahibi": "Al Jandal",
+      "misafir": "Jeddah Club",
+      "lig": "Division 1",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1649095,
+      "tarih": "2026-12-01",
+      "saat": "12:30",
+      "ev_sahibi": "Gaziantep FK",
+      "misafir": "Aliağa FAŞ",
+      "lig": "Türkiye Kupası",
+      "skor": "6 - 0"
+    },
+    {
+      "mac_id": 1653249,
+      "tarih": "2026-12-01",
+      "saat": "12:30",
+      "ev_sahibi": "Australia U17",
+      "misafir": "Senegal U17",
+      "lig": "World Cup - U17",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1653250,
+      "tarih": "2026-12-01",
+      "saat": "12:30",
+      "ev_sahibi": "Mali U17",
+      "misafir": "Dominican Republic U17",
+      "lig": "World Cup - U17",
+      "skor": "4 - 1"
+    },
+    {
+      "mac_id": 1595860,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Viktoria Köln U19",
+      "misafir": "Alemannia Aachen U19",
+      "lig": "U19 Bundesliga",
+      "skor": "5 - 1"
+    },
+    {
+      "mac_id": 1607887,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "De Graafschap U21",
+      "misafir": "Feyenoord U21",
+      "lig": "U21 Divisie 1",
+      "skor": ""
+    },
+    {
+      "mac_id": 1611464,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Olympique Akbou",
+      "misafir": "Témouchent",
+      "lig": "Ligue 1",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1619201,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Charlton Athletic U21",
+      "misafir": "Queens Park Rangers U21",
+      "lig": "Professional Development League",
+      "skor": "1 - 3"
+    },
+    {
+      "mac_id": 1619202,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Coventry City U21",
+      "misafir": "Bristol City U21",
+      "lig": "Professional Development League",
+      "skor": "1 - 4"
+    },
+    {
+      "mac_id": 1619203,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Huddersfield Town U21",
+      "misafir": "Fleetwood Town U21",
+      "lig": "Professional Development League",
+      "skor": "4 - 1"
+    },
+    {
+      "mac_id": 1619204,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Hull City U21",
+      "misafir": "Sheffield United U21",
+      "lig": "Professional Development League",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1635341,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "BUL",
+      "misafir": "Kigezi HomeBoyz",
+      "lig": "Premier League",
+      "skor": "3 - 2"
+    },
+    {
+      "mac_id": 1635342,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Lugazi",
+      "misafir": "URA",
+      "lig": "Premier League",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1635344,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Kitara",
+      "misafir": "Maroons",
+      "lig": "Premier League",
+      "skor": "4 - 1"
+    },
+    {
+      "mac_id": 1643937,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "RC Arba",
+      "misafir": "MC Saida",
+      "lig": "Ligue 2",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1644938,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "CS Manika",
+      "misafir": "Simba",
+      "lig": "Ligue 1",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1646227,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Étoile du Congo",
+      "misafir": "Rangers",
+      "lig": "Ligue 1",
+      "skor": "0 - 4"
+    },
+    {
+      "mac_id": 1646642,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Chanmari",
+      "misafir": "Mohammedan",
+      "lig": "I-League",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1648042,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Monza U20",
+      "misafir": "Virtus Entella U19",
+      "lig": "Coppa Italia Primavera",
+      "skor": "4 - 0"
+    },
+    {
+      "mac_id": 1648459,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Naft Gachsaran",
+      "misafir": "Naft Masjed Soleyman",
+      "lig": "Azadegan League",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1648460,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Pars Jonoubi JAM",
+      "misafir": "Mes Soongoun",
+      "lig": "Azadegan League",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1649297,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Al Ta'awon",
+      "misafir": "Al-Tahaddi",
+      "lig": "Premier League",
+      "skor": ""
+    },
+    {
+      "mac_id": 1649729,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Kondzo",
+      "misafir": "Étoile du Congo",
+      "lig": "Ligue 1",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1651401,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Turkey W",
+      "misafir": "Cameroon W",
+      "lig": "Friendlies Women",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1652963,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Al-Mergheni",
+      "misafir": "Al Hilal Port Sudan",
+      "lig": "Sudani Premier League",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1653251,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "Korea Republic U17",
+      "misafir": "Japan U17",
+      "lig": "World Cup - U17",
+      "skor": "0 - 3"
+    },
+    {
+      "mac_id": 1653639,
+      "tarih": "2026-12-01",
+      "saat": "13:00",
+      "ev_sahibi": "LPRC Oilers",
+      "misafir": "Heaven Eleven",
+      "lig": "LFA First Division",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1652962,
+      "tarih": "2026-12-01",
+      "saat": "13:15",
+      "ev_sahibi": "Al Hilal Karima",
+      "misafir": "Al-Hilal Omdurman II",
+      "lig": "Sudani Premier League",
+      "skor": "0 - 4"
+    },
+    {
+      "mac_id": 1651125,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Gomora United FC",
+      "misafir": "NWU FC",
+      "lig": "Cup",
+      "skor": "3 - 4"
+    },
+    {
+      "mac_id": 1651126,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Hungry Lions",
+      "misafir": "Casric Stars",
+      "lig": "Cup",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1651128,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Midlands Wanderers",
+      "misafir": "Lerumo Lions",
+      "lig": "Cup",
+      "skor": "3 - 2"
+    },
+    {
+      "mac_id": 1651129,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Orbit College",
+      "misafir": "Cape Town City",
+      "lig": "Cup",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1651132,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Venda FC",
+      "misafir": "Highbury",
+      "lig": "Cup",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1652964,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Dabrosa Halfa",
+      "misafir": "Al Taqadom",
+      "lig": "Sudani Premier League",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1653252,
+      "tarih": "2026-12-01",
+      "saat": "13:30",
+      "ev_sahibi": "Serbia U17",
+      "misafir": "China PR U17",
+      "lig": "World Cup - U17",
+      "skor": "4 - 2"
+    },
+    {
+      "mac_id": 1638244,
+      "tarih": "2026-12-01",
+      "saat": "14:00",
+      "ev_sahibi": "Papua New Guinea W",
+      "misafir": "Chinese Taipei W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "1 - 5"
+    },
+    {
+      "mac_id": 1644936,
+      "tarih": "2026-12-01",
+      "saat": "14:00",
+      "ev_sahibi": "Dauphins Noirs",
+      "misafir": "Céleste",
+      "lig": "Ligue 1",
+      "skor": ""
+    },
+    {
+      "mac_id": 1607227,
+      "tarih": "2026-12-01",
+      "saat": "14:15",
+      "ev_sahibi": "Al Shamal II",
+      "misafir": "UMM Salal",
+      "lig": "Second Division",
+      "skor": "1 - 4"
+    },
+    {
+      "mac_id": 1622669,
+      "tarih": "2026-12-01",
+      "saat": "14:20",
+      "ev_sahibi": "Al Tadhamon",
+      "misafir": "Al Arabi",
+      "lig": "Premier League",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1604080,
+      "tarih": "2026-12-01",
+      "saat": "14:30",
+      "ev_sahibi": "Al-Adalah",
+      "misafir": "Al-Raed",
+      "lig": "Division 1",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1648045,
+      "tarih": "2026-12-01",
+      "saat": "14:30",
+      "ev_sahibi": "Genoa U20",
+      "misafir": "Empoli U20",
+      "lig": "Coppa Italia Primavera",
+      "skor": "3 - 3"
+    },
+    {
+      "mac_id": 1653253,
+      "tarih": "2026-12-01",
+      "saat": "14:30",
+      "ev_sahibi": "Greece U17",
+      "misafir": "Ecuador U17",
+      "lig": "World Cup - U17",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1509223,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Dila",
+      "misafir": "Samgurali",
+      "lig": "Erovnuli Liga",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1509224,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "FC Iberia 1999",
+      "misafir": "Dinamo Batumi",
+      "lig": "Erovnuli Liga",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1598758,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Leixões U23",
+      "misafir": "Moreirense U23",
+      "lig": "Liga Revelação U23",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1598762,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Vizela U23",
+      "misafir": "Sporting Braga U23",
+      "lig": "Liga Revelação U23",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1632279,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Concordia",
+      "misafir": "CFR 1907 Cluj",
+      "lig": "Cupa României",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1632286,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Petrolul Ploiesti",
+      "misafir": "Sepsi OSK Sfantu Gheorghe",
+      "lig": "Cupa României",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1640304,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "National Bank of Egypt",
+      "misafir": "Smouha SC",
+      "lig": "League Cup",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1648468,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Turan",
+      "misafir": "Kapaz",
+      "lig": "Cup",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1649098,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Isparta 32 Spor",
+      "misafir": "Alanyaspor",
+      "lig": "Türkiye Kupası",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1649730,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "JS Talangaï",
+      "misafir": "Diables Noirs",
+      "lig": "Ligue 1",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1651402,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "South Korea W",
+      "misafir": "Belgium W",
+      "lig": "Friendlies Women",
+      "skor": "1 - 3"
+    },
+    {
+      "mac_id": 1653254,
+      "tarih": "2026-12-01",
+      "saat": "15:00",
+      "ev_sahibi": "Egypt U17",
+      "misafir": "Colombia U17",
+      "lig": "World Cup - U17",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1651403,
+      "tarih": "2026-12-01",
+      "saat": "15:30",
+      "ev_sahibi": "Ivory Coast W",
+      "misafir": "Senegal W",
+      "lig": "Friendlies Women",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1653255,
+      "tarih": "2026-12-01",
+      "saat": "15:30",
+      "ev_sahibi": "France U17",
+      "misafir": "Uganda U17",
+      "lig": "World Cup - U17",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1653256,
+      "tarih": "2026-12-01",
+      "saat": "15:30",
+      "ev_sahibi": "Venezuela U17",
+      "misafir": "Algeria U17",
+      "lig": "World Cup - U17",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1611459,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Ben Aknoun",
+      "misafir": "MC Oran",
+      "lig": "Ligue 1",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1611465,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "JS Saoura",
+      "misafir": "JS Kabylie",
+      "lig": "Ligue 1",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1621639,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Hapoel Azor",
+      "misafir": "Dimona",
+      "lig": "Liga Alef",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1646041,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Slovenia W",
+      "misafir": "Netherlands W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "1 - 4"
+    },
+    {
+      "mac_id": 1646053,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Pohronie",
+      "misafir": "Slovan Bratislava",
+      "lig": "Cup",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1649000,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Northern Ireland W",
+      "misafir": "Greece W",
+      "lig": "Friendlies Women",
+      "skor": "4 - 1"
+    },
+    {
+      "mac_id": 1652961,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Al Fallah",
+      "misafir": "Al Rabita Alsaleem",
+      "lig": "Sudani Premier League",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1653464,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Estonia W",
+      "misafir": "Lithuania W",
+      "lig": "Friendlies Women",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1653629,
+      "tarih": "2026-12-01",
+      "saat": "16:00",
+      "ev_sahibi": "Fassell",
+      "misafir": "Borough",
+      "lig": "LFA First Division",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1551155,
+      "tarih": "2026-12-01",
+      "saat": "16:30",
+      "ev_sahibi": "Dunav Ruse",
+      "misafir": "CSKA Sofia",
+      "lig": "First League",
+      "skor": ""
+    },
+    {
+      "mac_id": 1606568,
+      "tarih": "2026-12-01",
+      "saat": "16:30",
+      "ev_sahibi": "Al-Khor",
+      "misafir": "Muaither SC",
+      "lig": "Second Division",
+      "skor": "2 - 4"
+    },
+    {
+      "mac_id": 1638246,
+      "tarih": "2026-12-01",
+      "saat": "16:30",
+      "ev_sahibi": "Uzbekistan W",
+      "misafir": "Ghana W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 3"
+    },
+    {
+      "mac_id": 1646037,
+      "tarih": "2026-12-01",
+      "saat": "16:30",
+      "ev_sahibi": "Finland W",
+      "misafir": "Italy W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1622667,
+      "tarih": "2026-12-01",
+      "saat": "16:35",
+      "ev_sahibi": "Al Kuwait",
+      "misafir": "Al Salmiyah",
+      "lig": "Premier League",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1595812,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Rot-Weiß Erfurt U19",
+      "misafir": "Dynamo Dresden U19",
+      "lig": "U19 Bundesliga",
+      "skor": "3 - 0"
+    },
+    {
+      "mac_id": 1598760,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Penafiel U23",
+      "misafir": "Estoril U23",
+      "lig": "Liga Revelação U23",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1603620,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "AEK Larnaca",
+      "misafir": "AEL",
+      "lig": "1. Division",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1619206,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Cardiff City U21",
+      "misafir": "Colchester United U21",
+      "lig": "Professional Development League",
+      "skor": "6 - 1"
+    },
+    {
+      "mac_id": 1632288,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Progresul Spartac",
+      "misafir": "Universitatea Cluj",
+      "lig": "Cupa României",
+      "skor": "0 - 9"
+    },
+    {
+      "mac_id": 1635115,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Radnik Bijeljina",
+      "misafir": "Čelik",
+      "lig": "Premijer Liga",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1635347,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "UPDF",
+      "misafir": "Vipers",
+      "lig": "Premier League",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1646038,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Poland W",
+      "misafir": "Republic of Ireland W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1646039,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Portugal W",
+      "misafir": "Iceland W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1646043,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Ukraine W",
+      "misafir": "England W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 4"
+    },
+    {
+      "mac_id": 1648356,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "Holstein Kiel",
+      "misafir": "1. FC Köln",
+      "lig": "DFB Pokal",
+      "skor": "5 - 2"
+    },
+    {
+      "mac_id": 1648358,
+      "tarih": "2026-12-01",
+      "saat": "17:00",
+      "ev_sahibi": "VfB Stuttgart",
+      "misafir": "Dynamo Dresden",
+      "lig": "DFB Pokal",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1555559,
+      "tarih": "2026-12-01",
+      "saat": "17:30",
+      "ev_sahibi": "Ironi Tiberias",
+      "misafir": "Hapoel Ramat Gan",
+      "lig": "Ligat Ha'al",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1649099,
+      "tarih": "2026-12-01",
+      "saat": "17:30",
+      "ev_sahibi": "Karabük İdman Yurdu",
+      "misafir": "Konyaspor",
+      "lig": "Türkiye Kupası",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1555556,
+      "tarih": "2026-12-01",
+      "saat": "17:45",
+      "ev_sahibi": "Hapoel Katamon",
+      "misafir": "Hapoel Haifa",
+      "lig": "Ligat Ha'al",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1555562,
+      "tarih": "2026-12-01",
+      "saat": "17:45",
+      "ev_sahibi": "Maccabi Petah Tikva",
+      "misafir": "Hapoel Petah Tikva",
+      "lig": "Ligat Ha'al",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1648201,
+      "tarih": "2026-12-01",
+      "saat": "17:45",
+      "ev_sahibi": "Waalwijk",
+      "misafir": "Cambuur",
+      "lig": "KNVB Beker",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1555560,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Ironi Kiryat Shmona",
+      "misafir": "Maccabi Tel Aviv",
+      "lig": "Ligat Ha'al",
+      "skor": "1 - 3"
+    },
+    {
+      "mac_id": 1632280,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Corona Braşov",
+      "misafir": "Gloria Bistriţa",
+      "lig": "Cupa României",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1632282,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Bihor Oradea",
+      "misafir": "Arges Pitesti",
+      "lig": "Cupa României",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1632284,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "FCSB",
+      "misafir": "Csikszereda",
+      "lig": "Cupa României",
+      "skor": "4 - 0"
+    },
+    {
+      "mac_id": 1640305,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Pyramids FC",
+      "misafir": "Future FC",
+      "lig": "League Cup",
+      "skor": "4 - 2"
+    },
+    {
+      "mac_id": 1646042,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Switzerland W",
+      "misafir": "Austria W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1646668,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Brühl",
+      "misafir": "FC Aarau",
+      "lig": "Schweizer Cup",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1651659,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Antequera",
+      "misafir": "Levante",
+      "lig": "Copa del Rey",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1651677,
+      "tarih": "2026-12-01",
+      "saat": "18:00",
+      "ev_sahibi": "Reddis",
+      "misafir": "Racing Santander",
+      "lig": "Copa del Rey",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1566385,
+      "tarih": "2026-12-01",
+      "saat": "18:30",
+      "ev_sahibi": "Tus Dassendorf",
+      "misafir": "Pinneberg",
+      "lig": "Oberliga - Hamburg",
+      "skor": ""
+    },
+    {
+      "mac_id": 1647630,
+      "tarih": "2026-12-01",
+      "saat": "18:30",
+      "ev_sahibi": "Morocco W",
+      "misafir": "Venezuela W",
+      "lig": "Friendlies Women",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1651669,
+      "tarih": "2026-12-01",
+      "saat": "18:30",
+      "ev_sahibi": "Huesca",
+      "misafir": "Girona",
+      "lig": "Copa del Rey",
+      "skor": "2 - 3"
+    },
+    {
+      "mac_id": 1651635,
+      "tarih": "2026-12-01",
+      "saat": "18:45",
+      "ev_sahibi": "Victoria Wanderers",
+      "misafir": "Zurrieq",
+      "lig": "FA Trophy",
+      "skor": ""
+    },
+    {
+      "mac_id": 1564445,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Leyton Orient",
+      "misafir": "Peterborough",
+      "lig": "League One",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1623289,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Manchester City U21",
+      "misafir": "Dinamo Zagreb U21",
+      "lig": "Premier League International Cup",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1627157,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Wycombe U21",
+      "misafir": "Derby County U21",
+      "lig": "Premier League Cup",
+      "skor": "0 - 4"
+    },
+    {
+      "mac_id": 1638245,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "South Africa W",
+      "misafir": "Ecuador W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1640794,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "CR Belouizdad",
+      "misafir": "AC Douane",
+      "lig": "CAF Confederation Cup",
+      "skor": "6 - 0"
+    },
+    {
+      "mac_id": 1645558,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Real Oruro",
+      "misafir": "ABB",
+      "lig": "Primera División",
+      "skor": "1 - 5"
+    },
+    {
+      "mac_id": 1648052,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Nykobing FC",
+      "misafir": "Brondby",
+      "lig": "DBU Pokalen",
+      "skor": "1 - 6"
+    },
+    {
+      "mac_id": 1648187,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Willem II",
+      "misafir": "Excelsior",
+      "lig": "KNVB Beker",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1648188,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "AFC Amsterdam",
+      "misafir": "Purmersteijn",
+      "lig": "KNVB Beker",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1648190,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Almere City FC",
+      "misafir": "Vvsb",
+      "lig": "KNVB Beker",
+      "skor": "3 - 0"
+    },
+    {
+      "mac_id": 1648197,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "NAC Breda",
+      "misafir": "SC Genemuiden",
+      "lig": "KNVB Beker",
+      "skor": "5 - 1"
+    },
+    {
+      "mac_id": 1651636,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Lija Athletic",
+      "misafir": "Sannat Lions",
+      "lig": "FA Trophy",
+      "skor": ""
+    },
+    {
+      "mac_id": 1651656,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Albacete",
+      "misafir": "Las Palmas",
+      "lig": "Copa del Rey",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1651673,
+      "tarih": "2026-12-01",
+      "saat": "19:00",
+      "ev_sahibi": "Ponferradina",
+      "misafir": "FC Andorra",
+      "lig": "Copa del Rey",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1646044,
+      "tarih": "2026-12-01",
+      "saat": "19:15",
+      "ev_sahibi": "Wales W",
+      "misafir": "Norway W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1646040,
+      "tarih": "2026-12-01",
+      "saat": "19:25",
+      "ev_sahibi": "Scotland W",
+      "misafir": "Sweden W",
+      "lig": "World Cup - Women - Qualification Europe",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1580536,
+      "tarih": "2026-12-01",
+      "saat": "19:30",
+      "ev_sahibi": "Bangor City 1876 FC",
+      "misafir": "Ruthin Town",
+      "lig": "FAW Championship",
+      "skor": "5 - 0"
+    },
+    {
+      "mac_id": 1635116,
+      "tarih": "2026-12-01",
+      "saat": "19:30",
+      "ev_sahibi": "Zeljeznicar Sarajevo",
+      "misafir": "Sloga Doboj",
+      "lig": "Premijer Liga",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1646669,
+      "tarih": "2026-12-01",
+      "saat": "19:30",
+      "ev_sahibi": "Lausanne",
+      "misafir": "Grasshoppers",
+      "lig": "Schweizer Cup",
+      "skor": "4 - 1"
+    },
+    {
+      "mac_id": 1651637,
+      "tarih": "2026-12-01",
+      "saat": "19:30",
+      "ev_sahibi": "Fgura United",
+      "misafir": "Senglea Athletic",
+      "lig": "FA Trophy",
+      "skor": ""
+    },
+    {
+      "mac_id": 1556897,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Dunfermline",
+      "misafir": "Arbroath",
+      "lig": "Championship",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1562044,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Ballymena United",
+      "misafir": "Larne",
+      "lig": "Premiership",
+      "skor": ""
+    },
+    {
+      "mac_id": 1563887,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Accrington ST",
+      "misafir": "Crewe",
+      "lig": "League Two",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1563888,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Barnet",
+      "misafir": "Rotherham",
+      "lig": "League Two",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1563889,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Cheltenham",
+      "misafir": "Rochdale",
+      "lig": "League Two",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1563890,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Chesterfield",
+      "misafir": "Exeter City",
+      "lig": "League Two",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1563891,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Crawley Town",
+      "misafir": "Port Vale",
+      "lig": "League Two",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1563892,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Gillingham",
+      "misafir": "Swindon Town",
+      "lig": "League Two",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1563893,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Grimsby",
+      "misafir": "Colchester",
+      "lig": "League Two",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1563894,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Newport County",
+      "misafir": "Walsall",
+      "lig": "League Two",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1563895,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Northampton",
+      "misafir": "Fleetwood Town",
+      "lig": "League Two",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1563896,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Oldham",
+      "misafir": "Bristol Rovers",
+      "lig": "League Two",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1563897,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Tranmere",
+      "misafir": "Salford City",
+      "lig": "League Two",
+      "skor": ""
+    },
+    {
+      "mac_id": 1563898,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "York",
+      "misafir": "Shrewsbury",
+      "lig": "League Two",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1564439,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Barnsley",
+      "misafir": "Wycombe",
+      "lig": "League One",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1564440,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Blackpool",
+      "misafir": "Luton",
+      "lig": "League One",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1564441,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Bradford",
+      "misafir": "Milton Keynes Dons",
+      "lig": "League One",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1564442,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Burton Albion",
+      "misafir": "Wigan",
+      "lig": "League One",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1564443,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Cambridge United",
+      "misafir": "Leicester",
+      "lig": "League One",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1564444,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Huddersfield",
+      "misafir": "Stevenage",
+      "lig": "League One",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1564446,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Mansfield Town",
+      "misafir": "Stockport County",
+      "lig": "League One",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1564447,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Notts County",
+      "misafir": "AFC Wimbledon",
+      "lig": "League One",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1564448,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Oxford United",
+      "misafir": "Sheffield Wednesday",
+      "lig": "League One",
+      "skor": "2 - 1"
+    },
+    {
+      "mac_id": 1564449,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Plymouth",
+      "misafir": "Bromley",
+      "lig": "League One",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1587869,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Southport",
+      "misafir": "Macclesfield",
+      "lig": "National League - North",
+      "skor": ""
+    },
+    {
+      "mac_id": 1587889,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Harborough Town",
+      "misafir": "Radcliffe",
+      "lig": "National League - North",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1587893,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Marine",
+      "misafir": "Bedford Town",
+      "lig": "National League - North",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1596047,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Chatham Town",
+      "misafir": "St Albans City",
+      "lig": "Non League Premier - Isthmian",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1596070,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Cheshunt",
+      "misafir": "Dartford",
+      "lig": "Non League Premier - Isthmian",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1596115,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Leatherhead",
+      "misafir": "Eastbourne Borough",
+      "lig": "Non League Premier - Isthmian",
+      "skor": ""
+    },
+    {
+      "mac_id": 1596516,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Warrington Town",
+      "misafir": "Bury",
+      "lig": "Non League Premier - Northern",
+      "skor": "2 - 2"
+    },
+    {
+      "mac_id": 1597002,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Alvechurch",
+      "misafir": "Hitchin Town",
+      "lig": "Non League Premier - Southern Central",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1597004,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Bishop's Stortford",
+      "misafir": "Stourbridge",
+      "lig": "Non League Premier - Southern Central",
+      "skor": "2 - 0"
+    },
+    {
+      "mac_id": 1597398,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Berkhamsted",
+      "misafir": "Basingstoke Town",
+      "lig": "Non League Premier - Southern South",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1648352,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Bayern München",
+      "misafir": "Hertha BSC",
+      "lig": "DFB Pokal",
+      "skor": "3 - 1"
+    },
+    {
+      "mac_id": 1648353,
+      "tarih": "2026-12-01",
+      "saat": "19:45",
+      "ev_sahibi": "Borussia Mönchengladbach",
+      "misafir": "SV Darmstadt 98",
+      "lig": "DFB Pokal",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1557491,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Coventry",
+      "misafir": "Ipswich",
+      "lig": "Premier League",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1564450,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Reading",
+      "misafir": "Doncaster",
+      "lig": "League One",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1639884,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Inter",
+      "misafir": "Genoa",
+      "lig": "Coppa Italia",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1648186,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "GO Ahead Eagles",
+      "misafir": "FC OSS",
+      "lig": "KNVB Beker",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1651663,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Extremadura 1924",
+      "misafir": "Real Betis",
+      "lig": "Copa del Rey",
+      "skor": "1 - 1"
+    },
+    {
+      "mac_id": 1651664,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Europa Fc",
+      "misafir": "Rayo Vallecano",
+      "lig": "Copa del Rey",
+      "skor": "1 - 2"
+    },
+    {
+      "mac_id": 1651668,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "FC Cartagena",
+      "misafir": "Elche",
+      "lig": "Copa del Rey",
+      "skor": "1 - 3"
+    },
+    {
+      "mac_id": 1651672,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Numancia",
+      "misafir": "Athletic Club",
+      "lig": "Copa del Rey",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1651681,
+      "tarih": "2026-12-01",
+      "saat": "20:00",
+      "ev_sahibi": "Gimnástica Torrelavega",
+      "misafir": "Alaves",
+      "lig": "Copa del Rey",
+      "skor": "0 - 1"
+    },
+    {
+      "mac_id": 1648124,
+      "tarih": "2026-12-01",
+      "saat": "20:15",
+      "ev_sahibi": "Faetano",
+      "misafir": "Folgore",
+      "lig": "Campionato",
+      "skor": "0 - 2"
+    },
+    {
+      "mac_id": 1648125,
+      "tarih": "2026-12-01",
+      "saat": "20:15",
+      "ev_sahibi": "Murata",
+      "misafir": "Fiorentino",
+      "lig": "Campionato",
+      "skor": "1 - 0"
+    },
+    {
+      "mac_id": 1648126,
+      "tarih": "2026-12-01",
+      "saat": "20:15",
+      "ev_sahibi": "San Giovanni",
+      "misafir": "Juvenes / Dogana",
+      "lig": "Campionato",
+      "skor": "0 - 0"
+    },
+    {
+      "mac_id": 1645559,
+      "tarih": "2026-12-01",
+      "saat": "21:15",
+      "ev_sahibi": "Real Tomayapo",
+      "misafir": "Guabirá",
+      "lig": "Primera División",
+      "skor": ""
+    },
+    {
+      "mac_id": 1648038,
+      "tarih": "2026-12-01",
+      "saat": "22:00",
+      "ev_sahibi": "Club Sando",
+      "misafir": "Violette AC",
+      "lig": "CONCACAF Caribbean Club Championship",
+      "skor": ""
+    },
+    {
+      "mac_id": 1653376,
+      "tarih": "2026-12-01",
+      "saat": "22:00",
+      "ev_sahibi": "Canada W",
+      "misafir": "Mexico W",
+      "lig": "World Cup - Women - Qualification Concacaf",
+      "skor": ""
+    },
+    {
+      "mac_id": 1651155,
+      "tarih": "2026-12-01",
+      "saat": "23:20",
+      "ev_sahibi": "Bucaramanga",
+      "misafir": "Deportivo Cali",
+      "lig": "Primera A",
+      "skor": ""
+    },
+    {
+      "mac_id": 1645560,
+      "tarih": "2026-12-01",
+      "saat": "23:30",
+      "ev_sahibi": "Real Potosí",
+      "misafir": "Universitario de Vinto",
+      "lig": "Primera División",
+      "skor": ""
+    },
+    {
+      "mac_id": 1652932,
+      "tarih": "2026-12-01",
+      "saat": "23:30",
+      "ev_sahibi": "Deportivo Tachira FC",
+      "misafir": "Anzoátegui FC",
+      "lig": "Copa Venezuela",
+      "skor": ""
+    }
+  ]
+}
