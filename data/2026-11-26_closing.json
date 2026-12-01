@@ -1,7 +1,0 @@
-{
-  "date": "2026-11-26",
-  "mode": "closing",
-  "status": "error",
-  "error_message": "HTTPSConnectionPool(host='sportsapi.mackolik.com', port=443): Max retries exceeded with url: /api/sports/football/match-list?date=2026-11-26 (Caused by NameResolutionError(\"HTTPSConnection(host='sportsapi.mackolik.com', port=443): Failed to resolve 'sportsapi.mackolik.com' ([Errno -2] Name or service not known)\"))",
-  "matches": []
-}

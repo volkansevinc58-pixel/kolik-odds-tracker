@@ -1,7 +1,0 @@
-{
-  "date": "2026-11-29",
-  "mode": "closing",
-  "status": "error",
-  "error_message": "Message: \nStacktrace:\n#0 0x5a355bfd1f7a <unknown>\n#1 0x5a355b7c5935 <unknown>\n#2 0x5a355b806dd1 <unknown>\n#3 0x5a355b806fc1 <unknown>\n#4 0x5a355b845464 <unknown>\n#5 0x5a355b843ae3 <unknown>\n#6 0x5a355b8433f1 <unknown>\n#7 0x5a355b7fdc27 <unknown>\n#8 0x5a355b7fcf3e <unknown>\n#9 0x5a355b7fda11 <unknown>\n#10 0x5a355bf9392c <unknown>\n#11 0x5a355bf9216b <unknown>\n#12 0x5a355bf7ce15 <unknown>\n#13 0x5a355bf92d9a <unknown>\n#14 0x5a355bf652d9 <unknown>\n#15 0x5a355bfbb648 <unknown>\n#16 0x5a355bfbb7e5 <unknown>\n#17 0x5a355bfd0812 <unknown>\n#18 0x73e3d54abdeb <unknown>\n#19 0x73e3d553f4dc <unknown>\n",
-  "matches": []
-}
