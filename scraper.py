@@ -1,66 +1,68 @@
 import sys
 import json
 import os
-from datetime import datetime
-from selenium import webdriver
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from bs4 import BeautifulSoup
+import requests
+from datetime import datetime, timedelta
 
-def fetch_mackolik_data_selenium(date_str, mode):
-    print(f"Selenium ile Maçkolik'ten veri çekiliyor: Tarih={date_str}, Mod={mode}")
+def fetch_api_football(date_str, mode):
+    print(f"API-Football'dan veri çekiliyor: Tarih={date_str}, Mod={mode}")
     
+    api_key = os.environ.get("API_FOOTBALL_KEY")
+    if not api_key:
+        print("HATA: API_FOOTBALL_KEY bulunamadı!")
+        return
+
+    # API-Football'da tarih formatı YYYY-MM-DD
+    # Ligleri ve maçları çekmek için önce fikstürleri alalım
+    # Not: Ücretsiz plan sadece belirli ligleri kapsar, tümünü çekmek için parametreleri değiştirebiliriz.
+    # Şimdilik sadece o günün tüm maçlarını çekmeye çalışalım.
+    url = "https://v3.football.api-sports.io/fixtures"
+    
+    headers = {
+        "x-rapidapi-host": "v3.football.api-sports.io",
+        "x-rapidapi-key": api_key
+    }
+    
+    params = {
+        "date": date_str
+    }
+
     try:
-        dt = datetime.strptime(date_str, "%Y-%m-%d")
-        formatted_date = dt.strftime("%d/%m/%Y")
-    except:
-        formatted_date = date_str
-
-    # Maçkolik'in canlı sonuçlar sayfası (URL değişebilir)
-    url = f"https://www.mackolik.com/canli-sonuclar?date={formatted_date}"
-
-    chrome_options = Options()
-    chrome_options.add_argument("--headless")
-    chrome_options.add_argument("--no-sandbox")
-    chrome_options.add_argument("--disable-dev-shm-usage")
-    chrome_options.add_argument("--disable-gpu")
-    chrome_options.add_argument("--window-size=1920,1080")
-    chrome_options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
-
-    driver = None
-    try:
-        driver = webdriver.Chrome(options=chrome_options)
-        driver.get(url)
-
-        # Sayfanın yüklenmesini bekle (örneğin, maç listesinin gelmesini)
-        WebDriverWait(driver, 20).until(
-            EC.presence_of_element_located((By.CLASS_NAME, "match-list"))
-        )
-
-        soup = BeautifulSoup(driver.page_source, 'html.parser')
+        response = requests.get(url, headers=headers, params=params, timeout=20)
+        response.raise_for_status()
+        data = response.json()
+        
         matches = []
         
-        # Maçkolik HTML yapısına göre veri ayıklama (Bu kısım güncellenmeli!)
-        match_rows = soup.find_all('div', class_='match-row') 
-
-        for row in match_rows:
-            try:
-                # Buradaki class isimleri Maçkolik'in gerçek yapısına göre değiştirilmeli
-                home_team = row.find('span', class_='home-team').text.strip()
-                away_team = row.find('span', class_='away-team').text.strip()
-                score = row.find('span', class_='score').text.strip()
-                
-                match_info = {
-                    "Tarih": date_str,
-                    "Ev": home_team,
-                    "Deplasman": away_team,
-                    "Skor": score,
-                }
-                matches.append(match_info)
-            except Exception as e:
-                continue
+        # API-Football'dan gelen veriyi işle
+        if "response" in data:
+            for match in data["response"]:
+                try:
+                    fixture = match.get("fixture", {})
+                    teams = match.get("teams", {})
+                    goals = match.get("goals", {})
+                    
+                    # Takım isimleri
+                    ev_sahibi = teams.get("home", {}).get("name")
+                    misafir = teams.get("away", {}).get("name")
+                    
+                    # Skor (Eğer maç bittiyse)
+                    skor_ev = goals.get("home")
+                    skor_dep = goals.get("away")
+                    skor = f"{skor_ev} - {skor_dep}" if skor_ev is not None and skor_dep is not None else ""
+                    
+                    match_info = {
+                        "mac_id": fixture.get("id"),
+                        "tarih": date_str,
+                        "saat": fixture.get("date", "").split("T")[1][:5] if fixture.get("date") else "",
+                        "ev_sahibi": ev_sahibi,
+                        "misafir": misafir,
+                        "lig": match.get("league", {}).get("name"),
+                        "skor": skor
+                    }
+                    matches.append(match_info)
+                except Exception as e:
+                    continue
 
         final_data = {
             "date": date_str,
@@ -79,18 +81,21 @@ def fetch_mackolik_data_selenium(date_str, mode):
             "error_message": str(e),
             "matches": []
         }
-    finally:
-        if driver:
-            driver.quit()
 
     os.makedirs("data", exist_ok=True)
-    filename = f"data/{date_str}_{mode}_selenium.json"
+    filename = f"data/{date_str}_{mode}_api_football.json"
+    
     with open(filename, 'w', encoding='utf-8') as f:
         json.dump(final_data, f, ensure_ascii=False, indent=2)
-    print(f"Kaydedildi: {filename}")
+    
+    print(f"Başarıyla kaydedildi: {filename}")
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         print("Kullanım: python scraper.py <TARIH> <MOD>")
         sys.exit(1)
-    fetch_mackolik_data_selenium(sys.argv[1], sys.argv[2])
+        
+    date_arg = sys.argv[1]
+    mode_arg = sys.argv[2]
+    
+    fetch_api_football(date_arg, mode_arg)
