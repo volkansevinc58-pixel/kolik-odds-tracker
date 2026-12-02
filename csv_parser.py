@@ -1,9 +1,7 @@
-
 import csv
 import json
 import os
 import sys
-from datetime import datetime
 
 def parse_csv(file_path, date_str):
     print(f"CSV dosyası işleniyor: {file_path}")
@@ -14,9 +12,11 @@ def parse_csv(file_path, date_str):
         reader = csv.reader(f, delimiter=';')
         rows = list(reader)
         
-        # İlk 3 satır başlık ve tarih, 4. satırdan itibaren maçlar başlıyor
+        # İlk 3 satırı atla (başlık ve boş satırlar)
+        # 4. satırdan itibaren maçlar başlıyor
         for row in rows[3:]:
-            if len(row) < 7: # Eksik satırları atla
+            # Eğer satır çok kısaysa veya boşsa atla
+            if len(row) < 7:
                 continue
                 
             try:
@@ -26,6 +26,7 @@ def parse_csv(file_path, date_str):
                 misafir = row[5].strip()
                 
                 # Oranlar (Sütun indekslerine göre)
+                # CSV'de 8. indeks 1, 9. indeks X, 10. indeks 2
                 oran_1 = row[8].strip() if len(row) > 8 else ""
                 oran_X = row[9].strip() if len(row) > 9 else ""
                 oran_2 = row[10].strip() if len(row) > 10 else ""
