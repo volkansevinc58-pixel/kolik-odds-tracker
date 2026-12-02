@@ -1,18 +1,13 @@
-name: API-Football Otomatik Veri Kaydı
+name: Hibrit Veri Sistemi
 
 permissions:
   contents: write
 
 on:
-  schedule:
-    # Türkiye saati 23:59 (UTC 20:59) - Ertesi günün açılış oranları (şimdilik fikstür)
-    - cron: '59 20 * * *'
-    # Türkiye saati 10:00 (UTC 07:00) - Önceki günün kapanış oranları ve skorları
-    - cron: '0 7 * * *'
-  workflow_dispatch: # Manuel test için
+  workflow_dispatch:
 
 jobs:
-  scrape-data:
+  process-data:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,26 +20,13 @@ jobs:
       - name: Bağımlılıkları Yükle
         run: pip install -r requirements.txt
 
-      - name: Türkiye Saatini Ayarla
-        run: echo "TZ=Europe/Istanbul" >> $GITHUB_ENV
-        
-      - name: Veriyi Çek ve Kaydet
-        env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-        run: |
-          TOMORROW=$(date -d "tomorrow" +%Y-%m-%d)
-          YESTERDAY=$(date -d "yesterday" +%Y-%m-%d)
+      - name: Manuel CSV'yi İşle
+        run: python csv_parser.py data/2026-12-03_opening.csv 2026-12-03
           
-          python scraper.py $TOMORROW opening
-          python scraper.py $YESTERDAY closing
-          
-      - name: Analiz Motorunu Çalıştır
-        run: python analyzer.py
-
       - name: Değişiklikleri Commit Et ve Pushla
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "API-Football güncellemesi: $(date -u +%Y-%m-%d)"
+          git diff --staged --quiet || git commit -m "Manuel CSV işlendi: $(date -u +%Y-%m-%d)"
           git push
