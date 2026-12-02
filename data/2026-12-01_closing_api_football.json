@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "mode": "closing",
   "status": "success",
-  "match_count": 227,
+  "match_count": 224,
   "matches": [
     {
       "mac_id": 1653630,
@@ -662,15 +662,6 @@
       "skor": "2 - 0"
     },
     {
-      "mac_id": 1649297,
-      "tarih": "2026-12-01",
-      "saat": "13:00",
-      "ev_sahibi": "Al Ta'awon",
-      "misafir": "Al-Tahaddi",
-      "lig": "Premier League",
-      "skor": ""
-    },
-    {
       "mac_id": 1649729,
       "tarih": "2026-12-01",
       "saat": "13:00",
@@ -795,15 +786,6 @@
       "misafir": "Chinese Taipei W",
       "lig": "World Cup - Women - Qualification Europe",
       "skor": "1 - 5"
-    },
-    {
-      "mac_id": 1644936,
-      "tarih": "2026-12-01",
-      "saat": "14:00",
-      "ev_sahibi": "Dauphins Noirs",
-      "misafir": "Céleste",
-      "lig": "Ligue 1",
-      "skor": ""
     },
     {
       "mac_id": 1607227,
@@ -1379,7 +1361,7 @@
       "ev_sahibi": "Victoria Wanderers",
       "misafir": "Zurrieq",
       "lig": "FA Trophy",
-      "skor": ""
+      "skor": "7 - 3"
     },
     {
       "mac_id": 1564445,
@@ -1487,7 +1469,7 @@
       "ev_sahibi": "Lija Athletic",
       "misafir": "Sannat Lions",
       "lig": "FA Trophy",
-      "skor": ""
+      "skor": "2 - 4"
     },
     {
       "mac_id": 1651656,
@@ -1505,7 +1487,7 @@
       "ev_sahibi": "Ponferradina",
       "misafir": "FC Andorra",
       "lig": "Copa del Rey",
-      "skor": "0 - 1"
+      "skor": "1 - 2"
     },
     {
       "mac_id": 1646044,
@@ -1523,7 +1505,7 @@
       "ev_sahibi": "Scotland W",
       "misafir": "Sweden W",
       "lig": "World Cup - Women - Qualification Europe",
-      "skor": "0 - 1"
+      "skor": "0 - 2"
     },
     {
       "mac_id": 1580536,
@@ -1532,7 +1514,7 @@
       "ev_sahibi": "Bangor City 1876 FC",
       "misafir": "Ruthin Town",
       "lig": "FAW Championship",
-      "skor": "5 - 0"
+      "skor": "7 - 0"
     },
     {
       "mac_id": 1635116,
@@ -1550,7 +1532,7 @@
       "ev_sahibi": "Lausanne",
       "misafir": "Grasshoppers",
       "lig": "Schweizer Cup",
-      "skor": "4 - 1"
+      "skor": "5 - 1"
     },
     {
       "mac_id": 1651637,
@@ -1559,7 +1541,7 @@
       "ev_sahibi": "Fgura United",
       "misafir": "Senglea Athletic",
       "lig": "FA Trophy",
-      "skor": ""
+      "skor": "1 - 0"
     },
     {
       "mac_id": 1556897,
@@ -1586,7 +1568,7 @@
       "ev_sahibi": "Accrington ST",
       "misafir": "Crewe",
       "lig": "League Two",
-      "skor": "0 - 1"
+      "skor": "0 - 2"
     },
     {
       "mac_id": 1563888,
@@ -1595,7 +1577,7 @@
       "ev_sahibi": "Barnet",
       "misafir": "Rotherham",
       "lig": "League Two",
-      "skor": "2 - 0"
+      "skor": "3 - 0"
     },
     {
       "mac_id": 1563889,
@@ -1622,7 +1604,7 @@
       "ev_sahibi": "Crawley Town",
       "misafir": "Port Vale",
       "lig": "League Two",
-      "skor": "0 - 2"
+      "skor": "0 - 3"
     },
     {
       "mac_id": 1563892,
@@ -1631,7 +1613,7 @@
       "ev_sahibi": "Gillingham",
       "misafir": "Swindon Town",
       "lig": "League Two",
-      "skor": "0 - 0"
+      "skor": "1 - 0"
     },
     {
       "mac_id": 1563893,
@@ -1640,7 +1622,7 @@
       "ev_sahibi": "Grimsby",
       "misafir": "Colchester",
       "lig": "League Two",
-      "skor": "0 - 1"
+      "skor": "2 - 1"
     },
     {
       "mac_id": 1563894,
@@ -1649,7 +1631,7 @@
       "ev_sahibi": "Newport County",
       "misafir": "Walsall",
       "lig": "League Two",
-      "skor": "2 - 0"
+      "skor": "2 - 2"
     },
     {
       "mac_id": 1563895,
@@ -1670,22 +1652,13 @@
       "skor": "0 - 0"
     },
     {
-      "mac_id": 1563897,
-      "tarih": "2026-12-01",
-      "saat": "19:45",
-      "ev_sahibi": "Tranmere",
-      "misafir": "Salford City",
-      "lig": "League Two",
-      "skor": ""
-    },
-    {
       "mac_id": 1563898,
       "tarih": "2026-12-01",
       "saat": "19:45",
       "ev_sahibi": "York",
       "misafir": "Shrewsbury",
       "lig": "League Two",
-      "skor": "2 - 0"
+      "skor": "4 - 1"
     },
     {
       "mac_id": 1564439,
@@ -1694,7 +1667,7 @@
       "ev_sahibi": "Barnsley",
       "misafir": "Wycombe",
       "lig": "League One",
-      "skor": "1 - 1"
+      "skor": "2 - 2"
     },
     {
       "mac_id": 1564440,
@@ -1721,7 +1694,7 @@
       "ev_sahibi": "Burton Albion",
       "misafir": "Wigan",
       "lig": "League One",
-      "skor": "0 - 0"
+      "skor": "1 - 1"
     },
     {
       "mac_id": 1564443,
@@ -1730,7 +1703,7 @@
       "ev_sahibi": "Cambridge United",
       "misafir": "Leicester",
       "lig": "League One",
-      "skor": "2 - 0"
+      "skor": "3 - 0"
     },
     {
       "mac_id": 1564444,
@@ -1748,7 +1721,7 @@
       "ev_sahibi": "Mansfield Town",
       "misafir": "Stockport County",
       "lig": "League One",
-      "skor": "0 - 0"
+      "skor": "0 - 2"
     },
     {
       "mac_id": 1564447,
@@ -1757,7 +1730,7 @@
       "ev_sahibi": "Notts County",
       "misafir": "AFC Wimbledon",
       "lig": "League One",
-      "skor": "1 - 0"
+      "skor": "1 - 1"
     },
     {
       "mac_id": 1564448,
@@ -1775,7 +1748,7 @@
       "ev_sahibi": "Plymouth",
       "misafir": "Bromley",
       "lig": "League One",
-      "skor": "2 - 0"
+      "skor": "2 - 2"
     },
     {
       "mac_id": 1587869,
@@ -1793,7 +1766,7 @@
       "ev_sahibi": "Harborough Town",
       "misafir": "Radcliffe",
       "lig": "National League - North",
-      "skor": "2 - 0"
+      "skor": "3 - 0"
     },
     {
       "mac_id": 1587893,
@@ -1802,7 +1775,7 @@
       "ev_sahibi": "Marine",
       "misafir": "Bedford Town",
       "lig": "National League - North",
-      "skor": "0 - 1"
+      "skor": "2 - 1"
     },
     {
       "mac_id": 1596047,
@@ -1811,7 +1784,7 @@
       "ev_sahibi": "Chatham Town",
       "misafir": "St Albans City",
       "lig": "Non League Premier - Isthmian",
-      "skor": "1 - 0"
+      "skor": "1 - 1"
     },
     {
       "mac_id": 1596070,
@@ -1820,7 +1793,7 @@
       "ev_sahibi": "Cheshunt",
       "misafir": "Dartford",
       "lig": "Non League Premier - Isthmian",
-      "skor": "1 - 0"
+      "skor": "1 - 2"
     },
     {
       "mac_id": 1596115,
@@ -1838,7 +1811,7 @@
       "ev_sahibi": "Warrington Town",
       "misafir": "Bury",
       "lig": "Non League Premier - Northern",
-      "skor": "2 - 2"
+      "skor": "2 - 3"
     },
     {
       "mac_id": 1597002,
@@ -1847,7 +1820,7 @@
       "ev_sahibi": "Alvechurch",
       "misafir": "Hitchin Town",
       "lig": "Non League Premier - Southern Central",
-      "skor": "2 - 0"
+      "skor": "3 - 0"
     },
     {
       "mac_id": 1597004,
@@ -1856,7 +1829,7 @@
       "ev_sahibi": "Bishop's Stortford",
       "misafir": "Stourbridge",
       "lig": "Non League Premier - Southern Central",
-      "skor": "2 - 0"
+      "skor": "3 - 1"
     },
     {
       "mac_id": 1597398,
@@ -1874,7 +1847,7 @@
       "ev_sahibi": "Bayern München",
       "misafir": "Hertha BSC",
       "lig": "DFB Pokal",
-      "skor": "3 - 1"
+      "skor": "6 - 1"
     },
     {
       "mac_id": 1648353,
@@ -1883,7 +1856,7 @@
       "ev_sahibi": "Borussia Mönchengladbach",
       "misafir": "SV Darmstadt 98",
       "lig": "DFB Pokal",
-      "skor": "1 - 1"
+      "skor": "1 - 2"
     },
     {
       "mac_id": 1557491,
@@ -1892,7 +1865,7 @@
       "ev_sahibi": "Coventry",
       "misafir": "Ipswich",
       "lig": "Premier League",
-      "skor": "1 - 0"
+      "skor": "2 - 0"
     },
     {
       "mac_id": 1564450,
@@ -1901,7 +1874,7 @@
       "ev_sahibi": "Reading",
       "misafir": "Doncaster",
       "lig": "League One",
-      "skor": "0 - 0"
+      "skor": "1 - 2"
     },
     {
       "mac_id": 1639884,
@@ -1919,7 +1892,7 @@
       "ev_sahibi": "GO Ahead Eagles",
       "misafir": "FC OSS",
       "lig": "KNVB Beker",
-      "skor": "1 - 0"
+      "skor": "3 - 0"
     },
     {
       "mac_id": 1651663,
@@ -1928,7 +1901,7 @@
       "ev_sahibi": "Extremadura 1924",
       "misafir": "Real Betis",
       "lig": "Copa del Rey",
-      "skor": "1 - 1"
+      "skor": "1 - 3"
     },
     {
       "mac_id": 1651664,
@@ -1937,7 +1910,7 @@
       "ev_sahibi": "Europa Fc",
       "misafir": "Rayo Vallecano",
       "lig": "Copa del Rey",
-      "skor": "1 - 2"
+      "skor": "4 - 4"
     },
     {
       "mac_id": 1651668,
@@ -1946,7 +1919,7 @@
       "ev_sahibi": "FC Cartagena",
       "misafir": "Elche",
       "lig": "Copa del Rey",
-      "skor": "1 - 3"
+      "skor": "4 - 3"
     },
     {
       "mac_id": 1651672,
@@ -1955,7 +1928,7 @@
       "ev_sahibi": "Numancia",
       "misafir": "Athletic Club",
       "lig": "Copa del Rey",
-      "skor": "0 - 1"
+      "skor": "0 - 2"
     },
     {
       "mac_id": 1651681,
@@ -1964,7 +1937,7 @@
       "ev_sahibi": "Gimnástica Torrelavega",
       "misafir": "Alaves",
       "lig": "Copa del Rey",
-      "skor": "0 - 1"
+      "skor": "0 - 2"
     },
     {
       "mac_id": 1648124,
@@ -2000,7 +1973,7 @@
       "ev_sahibi": "Real Tomayapo",
       "misafir": "Guabirá",
       "lig": "Primera División",
-      "skor": ""
+      "skor": "0 - 0"
     },
     {
       "mac_id": 1648038,
@@ -2009,7 +1982,7 @@
       "ev_sahibi": "Club Sando",
       "misafir": "Violette AC",
       "lig": "CONCACAF Caribbean Club Championship",
-      "skor": ""
+      "skor": "0 - 3"
     },
     {
       "mac_id": 1653376,
@@ -2018,7 +1991,7 @@
       "ev_sahibi": "Canada W",
       "misafir": "Mexico W",
       "lig": "World Cup - Women - Qualification Concacaf",
-      "skor": ""
+      "skor": "1 - 0"
     },
     {
       "mac_id": 1651155,
@@ -2027,7 +2000,7 @@
       "ev_sahibi": "Bucaramanga",
       "misafir": "Deportivo Cali",
       "lig": "Primera A",
-      "skor": ""
+      "skor": "4 - 1"
     },
     {
       "mac_id": 1645560,
@@ -2036,7 +2009,7 @@
       "ev_sahibi": "Real Potosí",
       "misafir": "Universitario de Vinto",
       "lig": "Primera División",
-      "skor": ""
+      "skor": "0 - 1"
     },
     {
       "mac_id": 1652932,
@@ -2045,7 +2018,7 @@
       "ev_sahibi": "Deportivo Tachira FC",
       "misafir": "Anzoátegui FC",
       "lig": "Copa Venezuela",
-      "skor": ""
+      "skor": "4 - 1"
     }
   ]
 }
